@@ -55,7 +55,7 @@
     }
     </script>
 
-    <!-- Favicon Links (Updated to .webp based on GitHub image) -->
+    <!-- Favicon Links -->
     <link rel="icon" type="image/webp" href="images/favicon.webp">
     <link rel="apple-touch-icon" href="images/favicon.webp">
 
@@ -231,7 +231,7 @@
         .story-card h4 { font-size: 18px; margin-bottom: 12px; font-weight: 700;}
         .story-card p { font-size: 15px; color: var(--text-muted); }
 
-        .faq-container { max-width: 800px; margin: 0 auto; }
+        .faq-container { max-width: 800px; margin: 0 auto; width: 100%; }
         .faq-item { background: var(--bg-white); border: 1px solid var(--border-color); border-radius: var(--radius-md); margin-bottom: 16px; box-shadow: var(--shadow-soft); transition: 0.3s; }
         .faq-item:hover { border-color: var(--primary); }
         .faq-item summary { padding: 20px 24px; font-weight: 700; cursor: pointer; display: flex; justify-content: space-between; align-items: center; color: var(--text-dark); list-style: none; font-size: 16px; outline: none; }
@@ -335,6 +335,11 @@
             .stats-strip { grid-template-columns: 1fr; gap: 30px; padding: 40px 20px; }
             .email-pricing { flex-direction: column; text-align: center; gap: 24px; padding: 30px 20px;}
             .pricing-card.popular { transform: none; padding: 40px 20px;}
+            
+            /* FAQ Mobile Adjustments */
+            .faq-item summary { padding: 16px 15px; font-size: 15px; }
+            .faq-content { padding: 0 15px 16px; font-size: 14px; }
+
             .nav-links { display: none; }
             .sticky-bottom-bar { display: block; }
             .whatsapp-float { bottom: 75px; right: 16px; width: 50px; height: 50px; font-size: 26px;}
@@ -538,9 +543,11 @@
         </div>
     </section>
 
+    <!-- FAQs Section -->
     <section id="faqs" class="container section-padding">
         <div class="section-title" data-aos="fade-up">
-            <h2>Frequently Asked Questions</h2>
+            <!-- Point 1: Heading changed to FAQs to prevent text overflow -->
+            <h2>FAQs</h2>
             <p>Everything you need to know about our services.</p>
         </div>
         <div class="faq-container" data-aos="fade-up">
