@@ -1,904 +1,1626 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Knox Technologies | Websites</title>
-    
-    <meta name="description" content="Knox Technologies delivers premium web development, secure business email setup, scalable hosting, and enterprise IT infrastructure for high-growth brands.">
-    <meta name="keywords" content="Knox Technologies, Website Development, Corporate Email Setup, Web Hosting, Scalable IT Infrastructure, High-end Web Design, eCommerce Development, Managed IT Hosting, Zoho Mail Setup, Microsoft Azure, Google Cloud">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Knox Technologies — Business Automation, Custom Dashboards & High-Performance Websites</title>
+  <meta name="description" content="Knox Technologies builds custom business automation dashboards, WhatsApp & Telegram workflow bots, 24/7 managed self-hosted systems, and high-performance websites for Indian SMEs." />
+  <meta name="keywords" content="Knox Technologies, Business Automation India, Custom Web Dashboards, WhatsApp Automation Bots, Telegram Bots, Field Staff Tracking, AMC Tracker, Zoho Mail Setup, Website Development Mumbai" />
+  <meta name="author" content="Knox Technologies" />
+  <link rel="canonical" href="https://knoxit.in/" />
 
-    <!-- Site Name for Google Search -->
-    <meta property="og:site_name" content="Knox Technologies | Websites">
-    
-    <!-- Website Identity Schema -->
-    <script type="application/ld+json">
-    {
-      "@context" : "https://schema.org",
-      "@type" : "WebSite",
-      "name" : "Knox Technologies | Websites",
-      "url" : "https://knoxit.in/"
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://knoxit.in/" />
+  <meta property="og:site_name" content="Knox Technologies" />
+  <meta property="og:title" content="Knox Technologies — Business Automation & Web Systems for SMEs" />
+  <meta property="og:description" content="Replace manual Excel & WhatsApp chaos with custom web dashboards, 24/7 workflow bots, and high-performance websites." />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Knox Technologies — Business Automation & Web Systems" />
+  <meta name="twitter:description" content="Custom dashboards, WhatsApp & Telegram bots, 24/7 managed automation hosting, and corporate websites for Indian SMEs." />
+
+  <!-- Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#090D16',
+            slatecard: '#111827',
+            slateborder: '#1F2937',
+            electric: '#3B82F6',
+            emeraldaccent: '#10B981',
+          },
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      color-scheme: dark;
     }
-    </script>
 
-    <!-- Professional Sitelinks Schema -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ItemList",
-      "itemListElement": [
-        {
-          "@type": "SiteNavigationElement",
-          "position": 1,
-          "name": "Website Development",
-          "url": "https://knoxit.in/#services"
-        },
-        {
-          "@type": "SiteNavigationElement",
-          "position": 2,
-          "name": "Email Setup",
-          "url": "https://knoxit.in/#services"
-        },
-        {
-          "@type": "SiteNavigationElement",
-          "position": 3,
-          "name": "Hosting",
-          "url": "https://knoxit.in/#pricing"
-        },
-        {
-          "@type": "SiteNavigationElement",
-          "position": 4,
-          "name": "WhatsApp Now",
-          "url": "https://wa.me/918009262472"
-        }
-      ]
+    body {
+      background-color: #090D16;
+      color: #F9FAFB;
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
     }
-    </script>
 
-    <!-- Favicon Links -->
-    <link rel="icon" type="image/webp" href="images/favicon.webp">
-    <link rel="apple-touch-icon" href="images/favicon.webp">
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    /* Subtle grid and ambient glow */
+    .bg-grid-pattern {
+      background-size: 48px 48px;
+      background-image:
+        linear-gradient(to right, rgba(31, 41, 55, 0.35) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(31, 41, 55, 0.35) 1px, transparent 1px);
+    }
 
-    <style>
-        :root {
-            --primary: #6B21A8; 
-            --primary-light: #F4EDFF; 
-            --accent-gradient: linear-gradient(135deg, #7C3AED 0%, #DB2777 100%); 
-            --bg-white: #FFFFFF;
-            --text-dark: #111827;
-            --text-muted: #6B7280;
-            --border-color: #E5E7EB;
-            --success: #10B981; 
-            --warning: #F59E0B;
-            --shadow-soft: 0 10px 40px -10px rgba(107, 33, 168, 0.1);
-            --shadow-hover: 0 20px 50px -10px rgba(107, 33, 168, 0.2);
-            --radius-md: 16px;
-            --radius-lg: 24px;
-            --radius-pill: 50px;
-        }
+    .hero-glow {
+      background: radial-gradient(circle at 20% 25%, rgba(59, 130, 246, 0.14), transparent 45%),
+                  radial-gradient(circle at 80% 35%, rgba(16, 185, 129, 0.10), transparent 45%);
+    }
 
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
-        body { background-color: var(--bg-white); color: var(--text-dark); line-height: 1.6; overflow-x: hidden; padding-bottom: 0; }
-        a { text-decoration: none; color: inherit; }
-        ul { list-style: none; }
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    .card-surface {
+      background-color: #111827;
+      border: 1px solid #1F2937;
+      transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
 
-        header {
-            background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px);
-            position: fixed; width: 100%; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-        }
-        .nav-inner { display: flex; justify-content: space-between; align-items: center; height: 80px; }
-        .logo { font-size: 26px; font-weight: 800; color: var(--text-dark); }
-        .logo span { color: #3B82F6; } 
-        .nav-links { display: flex; gap: 32px; font-weight: 600; font-size: 15px;}
-        .nav-links a:hover { color: #DB2777; transition: 0.3s; }
-        .nav-cta {
-            background: var(--primary); color: var(--bg-white); padding: 10px 28px;
-            border-radius: var(--radius-pill); font-weight: 600; transition: 0.3s;
-        }
-        .nav-cta:hover { background: var(--accent-gradient); transform: translateY(-2px); }
+    .card-surface:hover {
+      border-color: rgba(59, 130, 246, 0.45);
+      box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.75);
+    }
 
-        .btn-gradient {
-            background: var(--accent-gradient); color: var(--bg-white); padding: 14px 32px;
-            border-radius: var(--radius-pill); font-weight: 600; display: inline-flex;
-            align-items: center; justify-content: center; gap: 8px; transition: 0.3s; border: none; cursor: pointer;
-            box-shadow: 0 4px 15px rgba(219, 39, 119, 0.3);
-        }
-        .btn-gradient:hover { transform: translateY(-3px); box-shadow: 0 8px 25px rgba(219, 39, 119, 0.4); }
-        .btn-outline {
-            background: transparent; color: var(--primary); border: 2px solid var(--primary);
-            padding: 12px 30px; border-radius: var(--radius-pill); font-weight: 600;
-            display: inline-flex; align-items: center; justify-content: center; gap: 8px; transition: 0.3s;
-        }
-        .btn-outline:hover { background: var(--primary-light); }
-        .btn-block { width: 100%; }
+    /* Live indicator pulse */
+    @keyframes pulseDot {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.65);
+      }
+      70% {
+        box-shadow: 0 0 0 8px rgba(16, 185, 129, 0);
+      }
+    }
+    .live-dot {
+      animation: pulseDot 2s infinite;
+    }
 
-        .section-padding { padding: 60px 0; }
-        
-        .section-title { text-align: center; margin-bottom: 40px; }
-        .section-title h2 { font-size: 42px; font-weight: 800; margin-bottom: 16px; color: var(--primary); white-space: nowrap; }
-        .section-title p { font-size: 18px; color: var(--text-muted); font-weight: 500;}
+    /* WhatsApp subtle pulse */
+    @keyframes waPulse {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.45);
+      }
+      70% {
+        box-shadow: 0 0 0 14px rgba(16, 185, 129, 0);
+      }
+    }
+    .wa-float-btn {
+      animation: waPulse 2.6s infinite;
+    }
 
-        .hero-wrapper {
-            background: linear-gradient(135deg, #F4EDFF 0%, #EAEBFF 50%, #FDF2F8 100%);
-            border-radius: 0 0 40px 40px;
-            padding-top: 140px;
-            padding-bottom: 60px;
-            margin-bottom: 40px;
-        }
-        .hero { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 60px; align-items: center; }
+    /* Smooth reveal on scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
 
-        @keyframes floatHorizontal {
-            0% { transform: translateX(-10px); }
-            50% { transform: translateX(10px); }
-            100% { transform: translateX(-10px); }
-        }
+    /* FAQ Accordion transition */
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease, opacity 0.25s ease;
+      opacity: 0;
+    }
+    .faq-item.active .faq-answer {
+      max-height: 300px;
+      opacity: 1;
+    }
+    .faq-item.active .faq-chevron {
+      transform: rotate(180deg);
+    }
 
-        .hero-content h1 { 
-            font-size: 54px; 
-            font-weight: 800; 
-            line-height: 1.15; 
-            margin-bottom: 24px; 
-            color: var(--text-dark);
-            animation: floatHorizontal 6s ease-in-out infinite;
-        }
-        .hero-content p { font-size: 18px; color: var(--text-muted); margin-bottom: 40px; }
-        .hero-buttons { display: flex; gap: 16px; margin-bottom: 30px; flex-wrap: wrap;}
-        .trusted-text { font-size: 14px; color: var(--success); font-weight: 700; margin-bottom: 16px; display: inline-block; background: #D1FAE5; padding: 6px 16px; border-radius: 20px;}
-
-        /* Typewriter CSS */
-        .typewriter-container { min-height: 90px; }
-        .cursor { display: inline-block; animation: blink 0.7s step-end infinite; font-weight: 800; color: var(--primary); margin-left: 2px;}
-        @keyframes blink { 50% { opacity: 0; } }
-
-        .widget-card { background: var(--bg-white); border-radius: var(--radius-lg); padding: 32px; box-shadow: var(--shadow-soft); border: 1px solid var(--primary-light); }
-        .widget-header { display: flex; justify-content: flex-end; margin-bottom: 24px; align-items: center; }
-        .dots { display: flex; gap: 6px; }
-        .dot { width: 12px; height: 12px; border-radius: 50%; }
-        .dot.r { background: #FF5F56; } .dot.y { background: #FFBD2E; } .dot.g { background: #27C93F; }
-
-        .stat-box { background: var(--primary-light); padding: 16px; border-radius: 12px; margin-bottom: 16px; position: relative; overflow: hidden; }
-        .stat-box::after { content: ''; position: absolute; top: 0; left: 0; width: 4px; height: 100%; background: var(--success); }
-        .stat-box h4 { font-size: 12px; color: var(--primary); text-transform: uppercase; letter-spacing: 1px; font-weight: 700;}
-        .stat-box h2 { font-size: 32px; font-weight: 700; margin: 4px 0; color: var(--success);} 
-        .stat-box p { font-size: 14px; color: var(--success); font-weight: 600; }
-        
-        .task-list { margin-top: 24px; width: 100%; border-collapse: collapse; }
-        .task-list th { text-align: left; font-size: 12px; color: var(--text-muted); padding-bottom: 12px; text-transform: uppercase; }
-        .task-list td { padding: 12px 0; border-top: 1px solid var(--border-color); font-size: 14px; font-weight: 600; }
-        .tag { padding: 4px 10px; border-radius: 20px; font-size: 11px; font-weight: 700; }
-        .tag-web { background: #E0E7FF; color: #4338CA; }
-        .tag-email { background: #FAE8FF; color: #A21CAF; }
-        .tag-hw { background: #F3F4F6; color: #4B5563; }
-        .status-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
-        .bg-live { background: var(--success); }
-        .bg-busy { background: var(--warning); }
-
-        .stats-strip { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--bg-white); padding: 40px 0; text-align: center; border-radius: var(--radius-lg); box-shadow: var(--shadow-soft); border: 1px solid var(--border-color); margin-bottom: 40px; }
-        .stat-item h3 { font-size: 40px; font-weight: 800; color: var(--primary); display: flex; align-items: center; justify-content: center; }
-        .stat-item p { font-size: 16px; color: var(--text-muted); font-weight: 600; margin-top: 4px;}
-
-        .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
-        .service-card { background: var(--bg-white); padding: 40px; border-radius: var(--radius-lg); box-shadow: var(--shadow-soft); transition: all 0.3s ease; border: 1px solid var(--border-color); }
-        .service-card:hover { transform: translateY(-10px); box-shadow: var(--shadow-hover); border-color: var(--primary); }
-        .service-icon { width: 60px; height: 60px; background: var(--primary-light); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 24px; color: var(--primary); margin-bottom: 24px; }
-        .service-card h3 { font-size: 22px; margin-bottom: 12px; font-weight: 700; color: var(--text-dark);}
-        .service-card p { color: var(--text-muted); font-size: 15px; margin-bottom: 24px; }
-        .service-link { font-weight: 700; color: #DB2777; display: inline-flex; align-items: center; gap: 8px; }
-
-        .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 40px; align-items: center;}
-        .pricing-card { background: var(--bg-white); padding: 40px 30px; border-radius: var(--radius-lg); border: 1px solid var(--border-color); display: flex; flex-direction: column; text-align: center; }
-        .pricing-card.popular { background: var(--primary); color: var(--bg-white); border: none; box-shadow: 0 20px 40px rgba(107, 33, 168, 0.3); transform: scale(1.05); padding: 50px 30px; }
-        .pricing-card h4 { font-size: 18px; margin-bottom: 4px; font-weight: 700; color: var(--primary);}
-        .pricing-card.popular h4 { color: #FBCFE8; }
-        .pricing-card .sub-text { font-size: 14px; font-weight: 600; margin-bottom: 24px; color: var(--text-muted); }
-        .pricing-card.popular .sub-text { color: #E9D5FF; }
-        .pricing-card .price { font-size: 42px; font-weight: 800; margin-bottom: 30px; }
-        .pricing-card .price span { font-size: 14px; font-weight: 500; }
-        .pricing-features { margin-bottom: 32px; flex-grow: 1; text-align: left;}
-        .pricing-features li { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; font-size: 15px; font-weight: 500; }
-        .pricing-card i, .pricing-card.popular i { color: var(--success) !important; font-size: 16px; }
-
-        .email-pricing { background: var(--accent-gradient); color: white; padding: 40px; border-radius: var(--radius-lg); display: flex; justify-content: space-between; align-items: center; box-shadow: var(--shadow-hover); }
-
-        .marquee-wrapper {
-            overflow: hidden; white-space: nowrap; width: 100%; position: relative; padding: 10px 0;
-            mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
-            -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
-        }
-        
-        .marquee-content { display: flex; width: max-content; gap: 30px; animation: scrollMarquee 30s linear infinite; }
-        .marquee-content-reverse { display: flex; width: max-content; gap: 30px; animation: scrollMarqueeReverse 30s linear infinite; }
-        
-        .marquee-content:hover, .marquee-content:active,
-        .marquee-content-reverse:hover, .marquee-content-reverse:active { animation-play-state: paused; }
-        
-        @keyframes scrollMarquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-        @keyframes scrollMarqueeReverse { from { transform: translateX(-50%); } to { transform: translateX(0); } }
-        
-        .story-card {
-            background: var(--bg-white); padding: 40px; border-radius: var(--radius-lg); 
-            box-shadow: var(--shadow-soft); text-align: center; border: 1px solid var(--primary-light);
-            min-width: 320px; flex-shrink: 0; white-space: normal;
-        }
-        .story-icon { font-size: 40px; color: var(--primary); margin-bottom: 24px; }
-        .story-card h4 { font-size: 18px; margin-bottom: 12px; font-weight: 700;}
-        .story-card p { font-size: 15px; color: var(--text-muted); }
-
-        .faq-container { max-width: 800px; margin: 0 auto; width: 100%; }
-        .faq-item { background: var(--bg-white); border: 1px solid var(--border-color); border-radius: var(--radius-md); margin-bottom: 16px; box-shadow: var(--shadow-soft); transition: 0.3s; }
-        .faq-item:hover { border-color: var(--primary); }
-        .faq-item summary { padding: 20px 24px; font-weight: 700; cursor: pointer; display: flex; justify-content: space-between; align-items: center; color: var(--text-dark); list-style: none; font-size: 16px; outline: none; }
-        .faq-item summary::-webkit-details-marker { display: none; }
-        .faq-item summary::after { content: '\f078'; font-family: "Font Awesome 6 Free"; font-weight: 900; color: var(--primary); transition: transform 0.3s; }
-        .faq-item[open] summary::after { transform: rotate(180deg); }
-        .faq-content { padding: 0 24px 24px; color: var(--text-muted); font-size: 15px; line-height: 1.6; }
-
-        .logo-card {
-            width: 180px; height: 120px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
-            background: var(--bg-white); border-radius: var(--radius-md); box-shadow: var(--shadow-soft); 
-            border: 1px solid var(--border-color); flex-shrink: 0;
-        }
-        .logo-card img { max-width: 80%; max-height: 45px; object-fit: contain; }
-        .logo-name { font-size: 13px; font-weight: 600; color: var(--text-muted); }
-
-        .contact-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 60px; align-items: start; }
-        .contact-info p.lead { font-size: 18px; color: var(--text-muted); margin-bottom: 40px; }
-        
-        .info-cards-wrapper { display: flex; flex-direction: column; gap: 20px; }
-        .info-card {
-            background: var(--bg-white); padding: 24px; border-radius: var(--radius-md);
-            box-shadow: var(--shadow-soft); border: 1px solid var(--border-color);
-            display: flex; gap: 16px; align-items: center; transition: 0.3s;
-        }
-        .info-card:hover { border-color: var(--primary); transform: translateX(5px); }
-        .info-icon { width: 50px; height: 50px; background: var(--primary-light); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--primary); font-size: 20px; flex-shrink: 0;}
-        .info-text h5 { font-size: 13px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 4px; font-weight: 700;}
-        .info-text p { font-size: 15px; font-weight: 600; color: var(--text-dark); line-height: 1.4; }
-
-        .contact-form { background: var(--primary); padding: 40px; border-radius: var(--radius-lg); color: white;}
-        .form-group { margin-bottom: 20px; }
-        .form-group label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 8px; color: #E9D5FF;}
-        .form-control { width: 100%; padding: 16px; border: none; border-radius: 12px; font-size: 15px; background: white; transition: 0.3s; }
-        .form-control:focus { outline: none; box-shadow: 0 0 0 4px rgba(219, 39, 119, 0.5); }
-        textarea.form-control { resize: vertical; min-height: 120px; }
-
-        .popup-overlay {
-            display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0,0,0,0.6); z-index: 10000; align-items: center; justify-content: center;
-            backdrop-filter: blur(5px); padding: 20px;
-        }
-        .popup-box {
-            background: white; padding: 40px; border-radius: 24px; text-align: center;
-            box-shadow: 0 20px 50px rgba(0,0,0,0.2); max-width: 400px; width: 100%;
-            animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); position: relative;
-        }
-        .modal-box {
-            background: white; padding: 40px; border-radius: 24px; text-align: left;
-            box-shadow: 0 20px 50px rgba(0,0,0,0.2); max-width: 600px; width: 100%;
-            animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); position: relative;
-            max-height: 80vh; overflow-y: auto; color: var(--text-dark);
-        }
-        .close-btn { position: absolute; top: 20px; right: 20px; font-size: 24px; cursor: pointer; color: var(--text-muted); }
-        @keyframes popIn { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
-        .popup-icon { color: var(--success); font-size: 60px; margin-bottom: 20px; }
-        .popup-box h3, .modal-box h3 { font-size: 24px; color: var(--text-dark); margin-bottom: 12px; font-weight: 700;}
-        .popup-box p, .modal-box p { color: var(--text-muted); font-size: 15px; margin-bottom: 15px;}
-
-        .corporate-footer { background: #111827; color: white; padding: 60px 0 30px; margin-top: 0; }
-        .footer-content { display: flex; flex-direction: column; align-items: center; gap: 30px; margin-bottom: 40px; }
-        .footer-links { display: flex; gap: 30px; flex-wrap: wrap; justify-content: center; }
-        .footer-links a { color: #D1D5DB; font-weight: 500; font-size: 15px; transition: 0.3s; cursor: pointer; }
-        .footer-links a:hover { color: #DB2777; }
-        .footer-socials { display: flex; gap: 20px; }
-        .footer-socials a {
-            width: 45px; height: 45px; border-radius: 50%;
-            display: flex; align-items: center; justify-content: center; font-size: 18px; color: white; transition: 0.3s;
-        }
-        .footer-socials a.insta { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
-        .footer-socials a.fb { background: #1877F2; }
-        .footer-socials a.yt { background: #FF0000; }
-        .footer-socials a:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(255,255,255,0.2); }
-        .footer-bottom { text-align: center; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); color: #9CA3AF; font-size: 14px; }
-
-        @keyframes pulse-wa {
-            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
-            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
-        }
-
-        .whatsapp-float {
-            position: fixed; width: 60px; height: 60px; bottom: 85px; right: 24px; background-color: #25d366; color: #FFF;
-            border-radius: 50px; display: flex; align-items: center; justify-content: center; font-size: 32px;
-            z-index: 1000; transition: all 0.3s ease; animation: pulse-wa 2s infinite;
-        }
-        .whatsapp-float:hover { transform: scale(1.1); }
-        
-        .sticky-bottom-bar { position: fixed; bottom: 0; left: 0; width: 100%; background: var(--primary); padding: 12px 24px; text-align: center; z-index: 999; box-shadow: 0 -5px 20px rgba(0,0,0,0.1); display: none; }
-        .sticky-bottom-bar a { color: white; font-weight: 700; font-size: 16px; display: flex; justify-content: center; align-items: center; gap: 10px; }
-
-        @media (max-width: 768px) {
-            .section-padding { padding: 40px 0; }
-            .section-title h2 { font-size: 32px; }
-            .hero-wrapper { padding-top: 120px; padding-bottom: 40px;} 
-            .hero, .contact-grid { grid-template-columns: 1fr; text-align: center;}
-            .hero-content h1 { font-size: 36px; }
-            .typewriter-container { min-height: 140px; }
-            .hero-buttons { justify-content: center; }
-            .pricing-grid, .services-grid { grid-template-columns: 1fr; }
-            .stats-strip { grid-template-columns: 1fr; gap: 30px; padding: 40px 20px; }
-            .email-pricing { flex-direction: column; text-align: center; gap: 24px; padding: 30px 20px;}
-            .pricing-card.popular { transform: none; padding: 40px 20px;}
-            
-            /* FAQ Mobile Adjustments */
-            .faq-item summary { padding: 16px 15px; font-size: 15px; }
-            .faq-content { padding: 0 15px 16px; font-size: 14px; }
-
-            .nav-links { display: none; }
-            .sticky-bottom-bar { display: block; }
-            .whatsapp-float { bottom: 75px; right: 16px; width: 50px; height: 50px; font-size: 26px;}
-            .info-card { flex-direction: column; text-align: center; gap: 10px;}
-            .contact-info p.lead { margin-bottom: 24px; }
-            .footer-links { flex-direction: column; align-items: center; gap: 15px; }
-            .corporate-footer { padding-bottom: 80px; } 
-        }
-    </style>
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #090D16;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1F2937;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #374151;
+    }
+  </style>
 </head>
-<body>
+<body class="bg-obsidian text-gray-100 selection:bg-electric/30 selection:text-white overflow-x-hidden">
 
-    <header>
-        <div class="container nav-inner">
-            <div class="logo"><a href="#">Knox<span>.</span></a></div>
-            <nav class="nav-links">
-                <a href="#services">Development</a>
-                <a href="#">Infrastructure</a>
-                <a href="#pricing">Pricing</a>
-            </nav>
-            <a href="https://wa.me/918009262472?text=Hi%20Knox%20Technologies,%20I%20want%20to%20upgrade%20my%20digital%20infrastructure." target="_blank" rel="noopener noreferrer" class="nav-cta">Get Started</a>
+  <!-- =========================================================
+       1. STICKY NAVBAR
+  ========================================================== -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 bg-obsidian/85 backdrop-blur-md border-b border-slateborder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-2.5 group focus:outline-none">
+          <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-electric to-blue-700 flex items-center justify-center shadow-lg shadow-electric/20 border border-blue-400/20">
+            <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 4v16" />
+              <path d="M18 4L8 12l10 8" />
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span class="font-heading font-extrabold text-lg tracking-tight text-white block">Knox <span class="text-electric">Technologies</span></span>
+            <span class="text-[10px] uppercase tracking-[0.18em] text-gray-400 font-medium hidden sm:block">knoxit.in</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-gray-300" aria-label="Primary Navigation">
+          <a href="#automation" class="hover:text-white transition-colors">Automation</a>
+          <a href="#websites" class="hover:text-white transition-colors">Websites</a>
+          <a href="#process" class="hover:text-white transition-colors">Process</a>
+          <a href="#work" class="hover:text-white transition-colors">Work</a>
+          <a href="#pricing" class="hover:text-white transition-colors">Pricing</a>
+          <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+        </nav>
+
+        <!-- Desktop CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-3">
+          <a href="#contact" onclick="prefillInquiry('Business Automation', 'Hi Knox Technologies, I would like to book a Free Workflow Audit for my business.')" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-electric hover:bg-blue-500 text-white text-sm font-semibold shadow-lg shadow-electric/20 transition-all">
+            Book Free Audit
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center p-2 rounded-lg text-gray-300 hover:text-white hover:bg-slatecard border border-slateborder transition-colors">
+            <svg id="menu-icon-open" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
         </div>
-    </header>
-
-    <div class="hero-wrapper">
-        <section class="container hero">
-            <div class="hero-content" data-aos="fade-right">
-                <div class="trusted-text"><i class="fa-solid fa-star"></i> Trusted by 100+ corporate clients</div>
-                <h1>The digital front your brand deserves.</h1>
-                <p class="typewriter-container"><span id="typewriter-text"></span><span class="cursor">|</span></p>
-                
-                <div class="hero-buttons">
-                    <a href="https://wa.me/918009262472?text=Hi%20Knox%20Technologies,%20I%20want%20to%20upgrade%20my%20digital%20infrastructure." target="_blank" rel="noopener noreferrer" class="btn-gradient">Get Started <i class="fa-solid fa-arrow-right"></i></a>
-                    <a href="#services" class="btn-outline"><span style="font-weight: 800; font-size: 16px;">&lt;/&gt;</span> Explore Services</a>
-                </div>
-            </div>
-
-            <div class="widget-card" data-aos="fade-left">
-                <div class="widget-header">
-                    <div class="dots"><div class="dot r"></div><div class="dot y"></div><div class="dot g"></div></div>
-                </div>
-                
-                <div class="stat-box">
-                    <h4>Server Uptime</h4>
-                    <h2>99.99%</h2>
-                    <p><i class="fa-solid fa-circle-check"></i> All systems nominal</p>
-                </div>
-
-                <table class="task-list">
-                    <tr>
-                        <th>Task / Engineer</th>
-                        <th>Category</th>
-                        <th>Status</th>
-                    </tr>
-                    <tr>
-                        <td>Shopify Custom Theme Deploy</td>
-                        <td><span class="tag tag-web">Web</span></td>
-                        <td><span class="status-dot bg-live"></span>Live</td>
-                    </tr>
-                    <tr>
-                        <td>Zoho Mail DMARC Setup</td>
-                        <td><span class="tag tag-email">Email</span></td>
-                        <td><span class="status-dot bg-live"></span>Secured</td>
-                    </tr>
-                    <tr>
-                        <td>Field Engineer Dispatch</td>
-                        <td><span class="tag tag-hw">Hardware</span></td>
-                        <td><span class="status-dot bg-busy"></span>Busy</td>
-                    </tr>
-                </table>
-            </div>
-        </section>
+      </div>
     </div>
 
-    <div class="container" data-aos="fade-up" id="stats-section">
-        <div class="section-title" style="margin-bottom: 30px;">
-            <h2>Achievements</h2>
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-slatecard border-b border-slateborder">
+      <div class="px-4 pt-3 pb-5 space-y-1.5">
+        <a href="#automation" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:bg-obsidian hover:text-white">Automation</a>
+        <a href="#websites" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:bg-obsidian hover:text-white">Websites</a>
+        <a href="#process" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:bg-obsidian hover:text-white">Process</a>
+        <a href="#work" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:bg-obsidian hover:text-white">Work</a>
+        <a href="#pricing" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:bg-obsidian hover:text-white">Pricing</a>
+        <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:bg-obsidian hover:text-white">Contact</a>
+        <div class="pt-2">
+          <a href="#contact" onclick="prefillInquiry('Business Automation', 'Hi Knox Technologies, I would like to book a Free Workflow Audit for my business.')" class="mobile-nav-link w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-electric hover:bg-blue-500 text-white text-sm font-semibold">
+            Book Free Audit
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
         </div>
-        <div class="stats-strip">
-            <div class="stat-item"><h3><span class="counter-value" data-target="4" data-suffix="+">0</span></h3><p>Years Experience</p></div>
-            <div class="stat-item"><h3><span class="counter-value" data-target="700" data-suffix="+">0</span></h3><p>Sites Built</p></div>
-            <div class="stat-item"><h3><span class="counter-value" data-target="1200" data-suffix="+">0</span></h3><p>Emails Managed</p></div>
-        </div>
+      </div>
     </div>
+  </header>
 
-    <section id="services" class="container section-padding">
-        <div class="section-title" data-aos="fade-up">
-            <h2>Our Services</h2>
-            <p>Start dominating the digital landscape with enterprise-grade tech.</p>
+  <main id="top">
+    <!-- =========================================================
+         2. HERO SECTION (AUTOMATION-FIRST)
+    ========================================================== -->
+    <section class="relative pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden hero-glow">
+      <div class="absolute inset-0 bg-grid-pattern opacity-40 pointer-events-none"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+          <!-- Hero Left -->
+          <div class="lg:col-span-6 space-y-7">
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-slatecard border border-slateborder text-xs font-semibold tracking-wider text-electric uppercase">
+              <span class="w-2 h-2 rounded-full bg-emeraldaccent live-dot"></span>
+              BUSINESS AUTOMATION &amp; WEB SYSTEMS
+            </div>
+
+            <h1 class="font-heading text-4xl sm:text-5xl lg:text-[52px] font-extrabold text-white leading-[1.12] tracking-tight">
+              Replace Manual Excel &amp; WhatsApp Chaos with <span class="text-transparent bg-clip-text bg-gradient-to-r from-electric to-emeraldaccent">Automated Systems.</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-gray-300 leading-relaxed max-w-xl">
+              We engineer custom operations dashboards, 24/7 WhatsApp &amp; Telegram workflow bots, and high-performance websites for Indian SMEs, service agencies, AMC providers, and clinics—hosted and managed end-to-end.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
+              <a href="https://wa.me/91YOUR_PHONE?text=Hi%20Knox%20Technologies%2C%20I%20want%20to%20book%20a%20Free%20Workflow%20Audit%20for%20my%20business." target="_blank" rel="noopener noreferrer" class="wa-dynamic-link inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-electric hover:bg-blue-500 text-white font-semibold text-sm sm:text-base shadow-xl shadow-electric/25 transition-all">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.906-.125-.453-.141-1.031-.344-1.766-.656-3.109-1.344-5.141-4.5-5.297-4.703-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .453-.078.703.531.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.156.328-.313.516-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"/></svg>
+                Book Free Workflow Audit
+              </a>
+              <a href="#automation" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-slatecard hover:bg-gray-800 text-gray-100 font-semibold text-sm sm:text-base border border-slateborder transition-all">
+                View Solutions
+                <svg class="w-4 h-4 text-gray-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+              </a>
+            </div>
+
+            <!-- Subtle Quick Proof -->
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-2 text-xs sm:text-sm text-gray-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-emeraldaccent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>
+                Zero Per-Seat SaaS Fees
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-emeraldaccent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>
+                Dedicated Cloud Hosting
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-emeraldaccent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>
+                Built for Indian SMEs
+              </span>
+            </div>
+          </div>
+
+          <!-- Hero Right: Coded Live Dashboard UI Mockup -->
+          <div class="lg:col-span-6">
+            <div class="relative rounded-2xl bg-slatecard border border-slateborder shadow-2xl shadow-black/70 overflow-hidden">
+              <!-- Top Window Chrome -->
+              <div class="flex items-center justify-between px-4 py-3 bg-[#0D1321] border-b border-slateborder">
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-emeraldaccent/80"></span>
+                  <span class="ml-2 text-xs font-mono text-gray-400 truncate">knox-ops-engine.knoxit.in</span>
+                </div>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emeraldaccent/10 text-emeraldaccent border border-emeraldaccent/30">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emeraldaccent live-dot"></span>
+                  Bot Active 24/7
+                </span>
+              </div>
+
+              <!-- Dashboard Content -->
+              <div class="p-4 sm:p-5 space-y-4">
+                <!-- KPI Metric Strip -->
+                <div class="grid grid-cols-3 gap-3">
+                  <div class="p-3 rounded-xl bg-obsidian border border-slateborder">
+                    <div class="text-[11px] text-gray-400 font-medium">Tasks Tracked</div>
+                    <div class="mt-1 flex items-baseline justify-between">
+                      <span class="font-heading text-xl sm:text-2xl font-bold text-white">42</span>
+                      <span class="text-[10px] font-semibold text-emeraldaccent bg-emeraldaccent/10 px-1.5 py-0.5 rounded">Live</span>
+                    </div>
+                  </div>
+                  <div class="p-3 rounded-xl bg-obsidian border border-slateborder">
+                    <div class="text-[11px] text-gray-400 font-medium">Auto-Alerts Sent</div>
+                    <div class="mt-1 flex items-baseline justify-between">
+                      <span class="font-heading text-xl sm:text-2xl font-bold text-white">128</span>
+                      <span class="text-[10px] font-semibold text-electric bg-electric/10 px-1.5 py-0.5 rounded">Today</span>
+                    </div>
+                  </div>
+                  <div class="p-3 rounded-xl bg-obsidian border border-slateborder">
+                    <div class="text-[11px] text-gray-400 font-medium">Cloud Uptime</div>
+                    <div class="mt-1 flex items-baseline justify-between">
+                      <span class="font-heading text-xl sm:text-2xl font-bold text-emeraldaccent">99.9%</span>
+                      <span class="text-[10px] font-semibold text-gray-400 hidden sm:inline">IST</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Mini Activity Bars -->
+                <div class="p-3.5 rounded-xl bg-obsidian border border-slateborder">
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="text-xs font-semibold text-gray-200">Automated Workflow Executions (7 Days)</span>
+                    <span class="text-[11px] text-emeraldaccent font-medium">+38% faster SLA</span>
+                  </div>
+                  <div class="grid grid-cols-7 gap-2 items-end h-16 px-1">
+                    <div class="flex flex-col items-center gap-1">
+                      <div class="w-full bg-electric/30 rounded-t h-7 border-t border-electric"></div>
+                      <span class="text-[10px] text-gray-500">Mon</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-1">
+                      <div class="w-full bg-electric/40 rounded-t h-9 border-t border-electric"></div>
+                      <span class="text-[10px] text-gray-500">Tue</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-1">
+                      <div class="w-full bg-electric/50 rounded-t h-11 border-t border-electric"></div>
+                      <span class="text-[10px] text-gray-500">Wed</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-1">
+                      <div class="w-full bg-electric/45 rounded-t h-10 border-t border-electric"></div>
+                      <span class="text-[10px] text-gray-500">Thu</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-1">
+                      <div class="w-full bg-electric/70 rounded-t h-12 border-t border-electric"></div>
+                      <span class="text-[10px] text-gray-500">Fri</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-1">
+                      <div class="w-full bg-emeraldaccent/50 rounded-t h-11 border-t border-emeraldaccent"></div>
+                      <span class="text-[10px] text-gray-500">Sat</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-1">
+                      <div class="w-full bg-emeraldaccent/75 rounded-t h-14 border-t border-emeraldaccent"></div>
+                      <span class="text-[10px] text-gray-300 font-semibold">Now</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Live Pipeline Feed -->
+                <div class="rounded-xl bg-obsidian border border-slateborder divide-y divide-slateborder">
+                  <div class="px-3.5 py-2.5 flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2.5 min-w-0">
+                      <span class="w-2 h-2 rounded-full bg-emeraldaccent shrink-0"></span>
+                      <div class="truncate">
+                        <p class="text-xs font-semibold text-gray-100 truncate">Field Tech Attendance &amp; Site Log Synced</p>
+                        <p class="text-[11px] text-gray-400 truncate">Telegram Bot → Operations Dashboard • 09:14 AM</p>
+                      </div>
+                    </div>
+                    <span class="shrink-0 text-[10px] font-semibold px-2 py-0.5 rounded bg-emeraldaccent/10 text-emeraldaccent border border-emeraldaccent/25">Verified</span>
+                  </div>
+                  <div class="px-3.5 py-2.5 flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2.5 min-w-0">
+                      <span class="w-2 h-2 rounded-full bg-electric shrink-0"></span>
+                      <div class="truncate">
+                        <p class="text-xs font-semibold text-gray-100 truncate">AMC Renewal &amp; Payment Reminder Sent</p>
+                        <p class="text-[11px] text-gray-400 truncate">WhatsApp Pipeline • ₹45,000 Invoice #INV-409</p>
+                      </div>
+                    </div>
+                    <span class="shrink-0 text-[10px] font-semibold px-2 py-0.5 rounded bg-electric/10 text-electric border border-electric/25">Auto-Sent</span>
+                  </div>
+                  <div class="px-3.5 py-2.5 flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2.5 min-w-0">
+                      <span class="w-2 h-2 rounded-full bg-emeraldaccent shrink-0"></span>
+                      <div class="truncate">
+                        <p class="text-xs font-semibold text-gray-100 truncate">Nightly Encrypted Backup &amp; Health Check</p>
+                        <p class="text-[11px] text-gray-400 truncate">Self-Hosted Cloud VM • 0 Errors Logged</p>
+                      </div>
+                    </div>
+                    <span class="shrink-0 text-[10px] font-semibold px-2 py-0.5 rounded bg-gray-800 text-gray-300 border border-slateborder">24/7 Watch</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
         </div>
-        <div class="services-grid">
-            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
-                <div class="service-icon"><i class="fa-solid fa-code"></i></div>
-                <h3>Premium Web Development</h3>
-                <p>We craft high-performance websites with custom UI/UX and mobile-responsive layouts. Fast loading and SEO optimized.</p>
-                <a href="#pricing" class="service-link">Explore packages <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
-                <div class="service-icon"><i class="fa-solid fa-envelope-circle-check"></i></div>
-                <h3>Corporate Email Setup</h3>
-                <p>Secure your professional identity with fully authenticated business email systems (SPF, DKIM, DMARC) via Zoho or Google.</p>
-                <a href="https://wa.me/918009262472?text=Hi%20Knox%20Technologies,%20I%20want%20to%20setup%20business%20email." target="_blank" rel="noopener noreferrer" class="service-link">Setup business email <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
-                <div class="service-icon"><i class="fa-solid fa-server"></i></div>
-                <h3>Enterprise Infrastructure</h3>
-                <p>Deploy custom eCommerce engines and logistics dashboards built for scale. We handle the complex backend.</p>
-                <a href="#pricing" class="service-link">View enterprise solutions <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-        </div>
+      </div>
     </section>
 
-    <section id="pricing" class="section-padding bg-light-purple" style="border-radius: 40px;">
-        <div class="container">
-            <div class="section-title" data-aos="fade-up">
-                <h2>Pricing Plans</h2>
-                <p>From lean startups to high-volume enterprise stores.</p>
+    <!-- =========================================================
+         3. TRUST / VALUE STRIP
+    ========================================================== -->
+    <section class="border-y border-slateborder bg-[#0C111D]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-lg bg-electric/10 border border-electric/20 flex items-center justify-center text-electric shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg>
             </div>
-            <div class="pricing-grid">
-                <div class="pricing-card" data-aos="fade-up" data-aos-delay="100">
-                    <h4>Starter</h4>
-                    <p class="sub-text">Website Development</p>
-                    <div class="price">₹12,499 <span>/project</span></div>
-                    <ul class="pricing-features">
-                        <li><i class="fa-solid fa-check-circle"></i> Premium Modern UI Design</li>
-                        <li><i class="fa-solid fa-check-circle"></i> Mobile Responsive Layout</li>
-                        <li><i class="fa-solid fa-check-circle"></i> Up to 5 Pages</li>
-                        <li><i class="fa-solid fa-check-circle"></i> SSL Setup & Fast Loading</li>
-                        <li><i class="fa-solid fa-check-circle"></i> 7 Days Delivery</li>
-                    </ul>
-                    <a href="https://wa.me/918009262472?text=Hi%20Knox%20Technologies,%20I%20am%20interested%20in%20Starter%20Website%20Package." target="_blank" rel="noopener noreferrer" class="btn-outline btn-block">Get Started</a>
-                </div>
-                <div class="pricing-card popular" data-aos="fade-up" data-aos-delay="200">
-                    <h4>Premium</h4>
-                    <p class="sub-text">Flagship Website</p>
-                    <div class="price">₹18,999 <span>/project</span></div>
-                    <ul class="pricing-features">
-                        <li><i class="fa-solid fa-circle-check"></i> Premium UI/UX & Animations</li>
-                        <li><i class="fa-solid fa-circle-check"></i> Custom Graphics & Landing Pages</li>
-                        <li><i class="fa-solid fa-circle-check"></i> Speed & SEO Optimization</li>
-                        <li><i class="fa-solid fa-circle-check"></i> Blog & Admin Dashboard</li>
-                        <li><i class="fa-solid fa-circle-check"></i> Lead Forms & Priority Support</li>
-                    </ul>
-                    <a href="https://wa.me/918009262472?text=Hi%20Knox%20Technologies,%20I%20am%20interested%20in%20Premium%20Website%20Package." target="_blank" rel="noopener noreferrer" class="btn-gradient btn-block" style="background: white; color: var(--primary); box-shadow: none;">Build Premium Site</a>
-                </div>
-                <div class="pricing-card" data-aos="fade-up" data-aos-delay="300">
-                    <h4>Enterprise</h4>
-                    <p class="sub-text">Business eCommerce</p>
-                    <div class="price">₹64,999 <span>/project</span></div>
-                    <ul class="pricing-features">
-                        <li><i class="fa-solid fa-check-circle"></i> Premium Store Design</li>
-                        <li><i class="fa-solid fa-check-circle"></i> Unlimited Products & Inventory</li>
-                        <li><i class="fa-solid fa-check-circle"></i> Razorpay/Stripe Integration</li>
-                        <li><i class="fa-solid fa-check-circle"></i> Shipping & Analytics Dashboard</li>
-                        <li><i class="fa-solid fa-check-circle"></i> Advanced Security Protection</li>
-                    </ul>
-                    <a href="https://wa.me/918009262472?text=Hi%20Knox%20Technologies,%20I%20am%20interested%20in%20Enterprise%20eCommerce%20Package." target="_blank" rel="noopener noreferrer" class="btn-outline btn-block">Launch Store</a>
-                </div>
+            <div>
+              <h3 class="text-sm font-bold text-white">24/7 Managed Cloud Hosting</h3>
+              <p class="text-xs text-gray-400">Dedicated uptime &amp; auto-recovery</p>
             </div>
-            <div class="email-pricing" data-aos="fade-up">
+          </div>
+
+          <div class="flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-lg bg-emeraldaccent/10 border border-emeraldaccent/20 flex items-center justify-center text-emeraldaccent shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z"/><path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/><path d="M12 2v2"/><path d="M12 22v-2"/><path d="m17 20.66-1-1.73"/><path d="M11 10.27 7 3.34"/><path d="m20.66 17-1.73-1"/><path d="m3.34 7 1.73 1"/></svg>
+            </div>
+            <div>
+              <h3 class="text-sm font-bold text-white">Custom Built for Your Workflow</h3>
+              <p class="text-xs text-gray-400">Matches your exact daily SOPs</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-lg bg-electric/10 border border-electric/20 flex items-center justify-center text-electric shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <div>
+              <h3 class="text-sm font-bold text-white">Zero Per-User Bloat</h3>
+              <p class="text-xs text-gray-400">Add unlimited staff without extra fees</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-lg bg-emeraldaccent/10 border border-emeraldaccent/20 flex items-center justify-center text-emeraldaccent shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </div>
+            <div>
+              <h3 class="text-sm font-bold text-white">Fast WhatsApp Support</h3>
+              <p class="text-xs text-gray-400">Direct engineer access, no ticket queues</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. PRIMARY SERVICES — BUSINESS AUTOMATION (FEATURED 70%)
+    ========================================================== -->
+    <section id="automation" class="py-20 md:py-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-14 reveal">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-electric/10 border border-electric/25 text-xs font-semibold text-electric uppercase tracking-wider mb-4">
+            Core Expertise • Business Automation
+          </div>
+          <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Self-Hosted Automation Systems That Run Your Operations 24/7
+          </h2>
+          <p class="mt-4 text-gray-400 text-base sm:text-lg">
+            Stop chasing status updates on phone calls and scattered spreadsheets. We build bespoke operational software and workflow bots tailored for service agencies, AMC teams, clinics, and growing offices.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Card A -->
+          <div class="card-surface rounded-2xl p-6 sm:p-8 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <div class="w-12 h-12 rounded-xl bg-electric/15 border border-electric/25 flex items-center justify-center text-electric">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+                </div>
+                <span class="text-xs font-mono text-emeraldaccent bg-emeraldaccent/10 border border-emeraldaccent/25 px-2.5 py-1 rounded-full">Real-Time Visibility</span>
+              </div>
+              <h3 class="font-heading text-xl font-bold text-white mb-2.5">Operations &amp; Field-Staff Dashboards</h3>
+              <p class="text-sm text-gray-400 leading-relaxed mb-5">
+                Centralized web dashboards built to monitor field technicians, office tasks, and team performance without micromanagement.
+              </p>
+              <ul class="space-y-2.5 text-sm text-gray-300">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Geo-stamped attendance &amp; live field engineer check-in logs
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Automatic task timers, SLA response tracking &amp; call durations
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  One-click daily &amp; monthly Excel/PDF management reports
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Card B -->
+          <div class="card-surface rounded-2xl p-6 sm:p-8 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <div class="w-12 h-12 rounded-xl bg-emeraldaccent/15 border border-emeraldaccent/25 flex items-center justify-center text-emeraldaccent">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+                </div>
+                <span class="text-xs font-mono text-electric bg-electric/10 border border-electric/25 px-2.5 py-1 rounded-full">Zero Missed Follow-ups</span>
+              </div>
+              <h3 class="font-heading text-xl font-bold text-white mb-2.5">WhatsApp &amp; Telegram Automation Bots</h3>
+              <p class="text-sm text-gray-400 leading-relaxed mb-5">
+                Turn the chat apps your staff and customers already use into structured, automated operational pipelines.
+              </p>
+              <ul class="space-y-2.5 text-sm text-gray-300">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Automated payment, invoice &amp; AMC renewal reminder alerts
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Scheduled end-of-day owner summaries &amp; pending task digests
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Instant website/form-to-WhatsApp lead &amp; approval pipelines
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Card C -->
+          <div class="card-surface rounded-2xl p-6 sm:p-8 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <div class="w-12 h-12 rounded-xl bg-electric/15 border border-electric/25 flex items-center justify-center text-electric">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect width="6" height="4" x="9" y="3" rx="1"/><path d="m9 14 2 2 4-4"/></svg>
+                </div>
+                <span class="text-xs font-mono text-emeraldaccent bg-emeraldaccent/10 border border-emeraldaccent/25 px-2.5 py-1 rounded-full">SME-Ready Modules</span>
+              </div>
+              <h3 class="font-heading text-xl font-bold text-white mb-2.5">Industry-Ready Trackers</h3>
+              <p class="text-sm text-gray-400 leading-relaxed mb-5">
+                Purpose-built digital trackers designed specifically for high-volume Indian service businesses, repair centers, and clinics.
+              </p>
+              <ul class="space-y-2.5 text-sm text-gray-300">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  AMC contract management, scheduled visits &amp; renewal logs
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Repair job-sheets, asset serial tracking &amp; billing approvals
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Digital visitor/gate logs &amp; live clinic/office queue tokens
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Card D -->
+          <div class="card-surface rounded-2xl p-6 sm:p-8 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <div class="w-12 h-12 rounded-xl bg-emeraldaccent/15 border border-emeraldaccent/25 flex items-center justify-center text-emeraldaccent">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                </div>
+                <span class="text-xs font-mono text-electric bg-electric/10 border border-electric/25 px-2.5 py-1 rounded-full">99.9% Uptime</span>
+              </div>
+              <h3 class="font-heading text-xl font-bold text-white mb-2.5">24/7 Managed Automation Hosting</h3>
+              <p class="text-sm text-gray-400 leading-relaxed mb-5">
+                We don’t just hand over scripts and disappear. We deploy, monitor, and maintain your automation infrastructure round-the-clock.
+              </p>
+              <ul class="space-y-2.5 text-sm text-gray-300">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Dedicated Linux cloud server deployment with systemd auto-restart
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Automated nightly encrypted database backups (IST schedule)
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Real-time error alert channels &amp; proactive bug resolution
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. BEFORE VS. AFTER AUTOMATION SECTION
+    ========================================================== -->
+    <section class="py-16 md:py-24 bg-[#0C111D] border-y border-slateborder">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+          <span class="text-xs font-semibold uppercase tracking-widest text-electric">Operational Impact</span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-white mt-2">
+            From Daily Firefighting to Predictable Control
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 max-w-5xl mx-auto">
+          <!-- Before -->
+          <div class="rounded-2xl bg-slatecard border border-rose-500/25 p-6 sm:p-8 reveal">
+            <div class="flex items-center gap-3 pb-5 mb-6 border-b border-slateborder">
+              <div class="w-10 h-10 rounded-lg bg-rose-500/10 border border-rose-500/25 flex items-center justify-center text-rose-400">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+              </div>
+              <div>
+                <span class="text-[11px] uppercase tracking-wider font-semibold text-rose-400">Before</span>
+                <h3 class="font-heading text-lg font-bold text-white">Manual Business Operations</h3>
+              </div>
+            </div>
+            <ul class="space-y-4 text-sm text-gray-300">
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-rose-500/15 text-rose-400 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✕</span>
+                <span>Staff updates buried inside hundreds of unorganized WhatsApp group messages.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-rose-500/15 text-rose-400 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✕</span>
+                <span>2–3 hours wasted every evening compiling Excel attendance, bills, and call logs.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-rose-500/15 text-rose-400 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✕</span>
+                <span>Missed AMC renewals, forgotten payment follow-ups, and delayed client updates.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-rose-500/15 text-rose-400 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✕</span>
+                <span>Expensive off-the-shelf SaaS tools charging ₹500–₹1,500 per user/month for unused features.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-rose-500/15 text-rose-400 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✕</span>
+                <span>Zero real-time visibility for owners when away from the office.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- After -->
+          <div class="rounded-2xl bg-slatecard border border-emeraldaccent/40 p-6 sm:p-8 shadow-xl shadow-emeraldaccent/5 reveal">
+            <div class="flex items-center gap-3 pb-5 mb-6 border-b border-slateborder">
+              <div class="w-10 h-10 rounded-lg bg-emeraldaccent/15 border border-emeraldaccent/30 flex items-center justify-center text-emeraldaccent">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+              </div>
+              <div>
+                <span class="text-[11px] uppercase tracking-wider font-semibold text-emeraldaccent">After</span>
+                <h3 class="font-heading text-lg font-bold text-white">Automated with Knox Technologies</h3>
+              </div>
+            </div>
+            <ul class="space-y-4 text-sm text-gray-200">
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-emeraldaccent/15 text-emeraldaccent flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                <span>Every check-in, job-sheet, and photo automatically structured into a live web dashboard.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-emeraldaccent/15 text-emeraldaccent flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                <span>Zero manual data entry—automated daily summaries delivered to leadership on schedule.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-emeraldaccent/15 text-emeraldaccent flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                <span>Proactive WhatsApp/Telegram alerts triggered automatically before renewals or SLA breaches.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-emeraldaccent/15 text-emeraldaccent flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                <span>Flat, predictable INR retainer with your own self-hosted database and unlimited team scale.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-emeraldaccent/15 text-emeraldaccent flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                <span>Instant mobile &amp; desktop clarity over every engineer, ticket, and rupee billed.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. SECONDARY SERVICES — WEBSITE DEVELOPMENT & BUSINESS EMAIL (30%)
+    ========================================================== -->
+    <section id="websites" class="py-16 md:py-22">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 reveal">
+          <div class="max-w-2xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slatecard border border-slateborder text-xs font-semibold text-gray-300 uppercase tracking-wider mb-3">
+              Secondary Vertical • Web &amp; Email Infrastructure
+            </div>
+            <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+              High-Performance Websites &amp; Corporate Email
+            </h2>
+            <p class="mt-2.5 text-sm sm:text-base text-gray-400">
+              Alongside automation, we build fast, conversion-focused digital storefronts and authenticated corporate email systems that elevate brand trust.
+            </p>
+          </div>
+          <a href="#pricing" class="text-sm font-semibold text-electric hover:text-blue-400 inline-flex items-center gap-1.5 shrink-0">
+            See Website Packages
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <!-- Web Card A -->
+          <div class="card-surface rounded-xl p-6 reveal">
+            <div class="w-10 h-10 rounded-lg bg-electric/10 border border-electric/20 flex items-center justify-center text-electric mb-4">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+            </div>
+            <h3 class="font-heading text-lg font-bold text-white mb-2">Custom Corporate &amp; Service Websites</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">
+              Mobile-first, ultra-fast static and dynamic websites engineered for high Google PageSpeed scores, clean SEO architecture, and direct WhatsApp lead capture.
+            </p>
+          </div>
+
+          <!-- Web Card B -->
+          <div class="card-surface rounded-xl p-6 reveal">
+            <div class="w-10 h-10 rounded-lg bg-emeraldaccent/10 border border-emeraldaccent/20 flex items-center justify-center text-emeraldaccent mb-4">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </div>
+            <h3 class="font-heading text-lg font-bold text-white mb-2">Business Email &amp; Domain Setup</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">
+              Upgrade from @gmail.com to branded Zoho Mail or Google Workspace mailboxes with strict DNS, SPF, DKIM, and DMARC security so client emails never hit spam.
+            </p>
+          </div>
+
+          <!-- Web Card C -->
+          <div class="card-surface rounded-xl p-6 reveal">
+            <div class="w-10 h-10 rounded-lg bg-electric/10 border border-electric/20 flex items-center justify-center text-electric mb-4">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+            </div>
+            <h3 class="font-heading text-lg font-bold text-white mb-2">Website Care &amp; Hosting Retainers</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">
+              Hands-off technical care including SSL renewal, cloud hosting optimization, automated off-site backups, and monthly content or section updates.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. HOW IT WORKS (3-STEP HORIZONTAL FLOW)
+    ========================================================== -->
+    <section id="process" class="py-18 md:py-24 bg-[#0C111D] border-y border-slateborder">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <span class="text-xs font-semibold uppercase tracking-widest text-emeraldaccent">Execution Process</span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-white mt-2">
+            From Bottleneck to Automated in 3 Clear Steps
+          </h2>
+        </div>
+
+        <div class="relative grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Connecting line on desktop -->
+          <div class="hidden md:block absolute top-10 left-[16%] right-[16%] h-px bg-gradient-to-r from-electric/40 via-emeraldaccent/50 to-electric/40 pointer-events-none"></div>
+
+          <!-- Step 01 -->
+          <div class="relative card-surface rounded-2xl p-6 sm:p-7 reveal">
+            <div class="w-12 h-12 rounded-xl bg-obsidian border border-electric/40 flex items-center justify-center font-heading font-extrabold text-electric text-lg mb-5 relative z-10">
+              01
+            </div>
+            <h3 class="font-heading text-lg font-bold text-white mb-2">Free Workflow Audit</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">
+              We review your current Excel sheets, WhatsApp groups, and manual bottlenecks on a quick 20-minute call and map a clean automation or website blueprint.
+            </p>
+          </div>
+
+          <!-- Step 02 -->
+          <div class="relative card-surface rounded-2xl p-6 sm:p-7 reveal">
+            <div class="w-12 h-12 rounded-xl bg-obsidian border border-emeraldaccent/40 flex items-center justify-center font-heading font-extrabold text-emeraldaccent text-lg mb-5 relative z-10">
+              02
+            </div>
+            <h3 class="font-heading text-lg font-bold text-white mb-2">Build &amp; Server Setup</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">
+              We code your custom dashboard, bots, or corporate website, configure dedicated cloud servers and DNS security, and test every flow against real business data.
+            </p>
+          </div>
+
+          <!-- Step 03 -->
+          <div class="relative card-surface rounded-2xl p-6 sm:p-7 reveal">
+            <div class="w-12 h-12 rounded-xl bg-obsidian border border-electric/40 flex items-center justify-center font-heading font-extrabold text-electric text-lg mb-5 relative z-10">
+              03
+            </div>
+            <h3 class="font-heading text-lg font-bold text-white mb-2">Go Live + 24/7 Support</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">
+              We onboard your team in minutes, switch live operations on, and keep your system backed up, monitored, and supported directly on WhatsApp.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. SELECTED WORK / SHOWCASE
+    ========================================================== -->
+    <section id="work" class="py-20 md:py-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-widest text-electric">Selected Work</span>
+            <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-white mt-2">
+              Live Systems &amp; Client Deployments
+            </h2>
+          </div>
+
+          <!-- Filter Tabs -->
+          <div class="inline-flex p-1 rounded-xl bg-slatecard border border-slateborder self-start md:self-auto" role="tablist" aria-label="Filter Work">
+            <button type="button" data-filter="all" class="work-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-electric text-white transition-all">All</button>
+            <button type="button" data-filter="automation" class="work-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-gray-400 hover:text-white transition-all">Automation Systems</button>
+            <button type="button" data-filter="websites" class="work-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-gray-400 hover:text-white transition-all">Websites</button>
+          </div>
+        </div>
+
+        <div id="work-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- Automation Showcase 1 -->
+          <article data-category="automation" class="work-card card-surface rounded-2xl overflow-hidden flex flex-col justify-between reveal">
+            <div>
+              <!-- Coded Mini UI Preview -->
+              <div class="h-44 bg-obsidian border-b border-slateborder p-4 flex flex-col justify-between relative overflow-hidden">
+                <div class="flex items-center justify-between text-[11px] font-mono text-gray-400">
+                  <span>ENG-TRACK • LIVE</span>
+                  <span class="text-emeraldaccent flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emeraldaccent"></span>14 Active</span>
+                </div>
+                <div class="space-y-2 my-2">
+                  <div class="flex items-center justify-between px-2.5 py-1.5 rounded bg-slatecard border border-slateborder text-[11px]">
+                    <span class="text-gray-200 font-medium">CN-412 • Site Visit Completed</span>
+                    <span class="text-emeraldaccent font-mono">01h 18m</span>
+                  </div>
+                  <div class="flex items-center justify-between px-2.5 py-1.5 rounded bg-slatecard border border-slateborder text-[11px]">
+                    <span class="text-gray-200 font-medium">CN-415 • Engineer En Route</span>
+                    <span class="text-electric font-mono">GPS OK</span>
+                  </div>
+                </div>
+                <div class="text-[10px] text-gray-500 font-mono">Auto-Sync: SQLite + Telegram Bot</div>
+              </div>
+
+              <div class="p-6">
+                <span class="inline-block text-[11px] font-semibold uppercase tracking-wider text-emeraldaccent bg-emeraldaccent/10 border border-emeraldaccent/25 px-2.5 py-0.5 rounded-full mb-3">Automation System</span>
+                <h3 class="font-heading text-lg font-bold text-white mb-2">Field Operations Tracker</h3>
+                <p class="text-sm text-gray-400 leading-relaxed">
+                  End-to-end attendance, live field-engineer dispatch, ticket duration timers, and automated monthly attendance reports built for IT &amp; AMC service teams.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6">
+              <a href="#contact" onclick="prefillInquiry('Custom Dashboard', 'Hi Knox Technologies, I would like to request a Live Demo of the Field Operations Tracker.')" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-electric/15 hover:bg-electric text-electric hover:text-white border border-electric/30 text-sm font-semibold transition-all">
+                Request Live Demo
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Automation Showcase 2 -->
+          <article data-category="automation" class="work-card card-surface rounded-2xl overflow-hidden flex flex-col justify-between reveal">
+            <div>
+              <!-- Coded Mini UI Preview -->
+              <div class="h-44 bg-obsidian border-b border-slateborder p-4 flex flex-col justify-between">
+                <div class="flex items-center justify-between text-[11px] font-mono text-gray-400">
+                  <span>ALERT-PIPELINE • 24/7</span>
+                  <span class="text-electric">99.98% OK</span>
+                </div>
+                <div class="grid grid-cols-2 gap-2 my-2">
+                  <div class="p-2.5 rounded bg-slatecard border border-slateborder">
+                    <div class="text-[10px] text-gray-400">Billing Approvals</div>
+                    <div class="text-base font-heading font-bold text-white mt-0.5">19 Cleared</div>
+                  </div>
+                  <div class="p-2.5 rounded bg-slatecard border border-slateborder">
+                    <div class="text-[10px] text-gray-400">Error Alerts</div>
+                    <div class="text-base font-heading font-bold text-emeraldaccent mt-0.5">0 Critical</div>
+                  </div>
+                </div>
+                <div class="text-[10px] text-gray-500 font-mono">Queue Engine • Nightly Cleanup (IST)</div>
+              </div>
+
+              <div class="p-6">
+                <span class="inline-block text-[11px] font-semibold uppercase tracking-wider text-emeraldaccent bg-emeraldaccent/10 border border-emeraldaccent/25 px-2.5 py-0.5 rounded-full mb-3">Automation System</span>
+                <h3 class="font-heading text-lg font-bold text-white mb-2">Automated Alert Dashboard</h3>
+                <p class="text-sm text-gray-400 leading-relaxed">
+                  Persistent queue-based alert hub handling WhatsApp/Telegram renewal triggers, billing sign-offs, and plain-language health monitoring across cloud bots.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6">
+              <a href="#contact" onclick="prefillInquiry('Business Automation', 'Hi Knox Technologies, I would like to request a Live Demo of the Automated Alert Dashboard.')" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-electric/15 hover:bg-electric text-electric hover:text-white border border-electric/30 text-sm font-semibold transition-all">
+                Request Live Demo
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Website Showcase 1: WBT Enviro Solutions -->
+          <article data-category="websites" class="work-card card-surface rounded-2xl overflow-hidden flex flex-col justify-between reveal">
+            <div>
+              <div class="h-44 bg-obsidian border-b border-slateborder p-4 flex flex-col justify-between">
+                <div class="flex items-center gap-1.5 text-[10px] font-mono text-gray-400 bg-slatecard px-2.5 py-1 rounded border border-slateborder">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emeraldaccent"></span>
+                  https://wbtenviro.com
+                </div>
+                <div class="my-auto py-2">
+                  <div class="text-xs font-semibold text-emeraldaccent uppercase tracking-wider">Industrial B2B Portal</div>
+                  <div class="font-heading text-lg font-bold text-white mt-1">WBT Enviro Solutions</div>
+                  <div class="text-[11px] text-gray-400 mt-1">ETP • STP • Water Treatment Engineering</div>
+                </div>
+              </div>
+              <div class="p-6">
+                <span class="inline-block text-[11px] font-semibold uppercase tracking-wider text-electric bg-electric/10 border border-electric/25 px-2.5 py-0.5 rounded-full mb-3">Corporate Website</span>
+                <h3 class="font-heading text-lg font-bold text-white mb-2">WBT Enviro Solutions</h3>
+                <p class="text-sm text-gray-400 leading-relaxed">
+                  High-credibility industrial B2B website featuring structured service catalogs, project showcases, Zoho Mail integration, and instant inquiry routing.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6">
+              <a href="https://wbtenviro.com" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-obsidian hover:bg-gray-800 text-gray-200 border border-slateborder text-sm font-semibold transition-all">
+                Visit wbtenviro.com
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Website Showcase 2: Paint By Muin -->
+          <article data-category="websites" class="work-card card-surface rounded-2xl overflow-hidden flex flex-col justify-between reveal">
+            <div>
+              <div class="h-44 bg-obsidian border-b border-slateborder p-4 flex flex-col justify-between">
+                <div class="flex items-center gap-1.5 text-[10px] font-mono text-gray-400 bg-slatecard px-2.5 py-1 rounded border border-slateborder">
+                  <span class="w-1.5 h-1.5 rounded-full bg-electric"></span>
+                  https://paintbymuin.co.in
+                </div>
+                <div class="my-auto py-2">
+                  <div class="text-xs font-semibold text-electric uppercase tracking-wider">Service Brand Website</div>
+                  <div class="font-heading text-lg font-bold text-white mt-1">Paint By Muin</div>
+                  <div class="text-[11px] text-gray-400 mt-1">Interior &amp; Exterior Painting Services</div>
+                </div>
+              </div>
+              <div class="p-6">
+                <span class="inline-block text-[11px] font-semibold uppercase tracking-wider text-electric bg-electric/10 border border-electric/25 px-2.5 py-0.5 rounded-full mb-3">Service Website</span>
+                <h3 class="font-heading text-lg font-bold text-white mb-2">Paint By Muin</h3>
+                <p class="text-sm text-gray-400 leading-relaxed">
+                  Mobile-first service website engineered for rapid local discovery, clear service packages, and frictionless WhatsApp estimate bookings.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6">
+              <a href="https://paintbymuin.co.in" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-obsidian hover:bg-gray-800 text-gray-200 border border-slateborder text-sm font-semibold transition-all">
+                Visit paintbymuin.co.in
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Website Showcase 3: EazyCalc -->
+          <article data-category="websites" class="work-card card-surface rounded-2xl overflow-hidden flex flex-col justify-between reveal">
+            <div>
+              <div class="h-44 bg-obsidian border-b border-slateborder p-4 flex flex-col justify-between">
+                <div class="flex items-center gap-1.5 text-[10px] font-mono text-gray-400 bg-slatecard px-2.5 py-1 rounded border border-slateborder">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emeraldaccent"></span>
+                  https://eazycalc.in
+                </div>
+                <div class="my-auto py-2">
+                  <div class="text-xs font-semibold text-emeraldaccent uppercase tracking-wider">FinTech Web Utility</div>
+                  <div class="font-heading text-lg font-bold text-white mt-1">EazyCalc</div>
+                  <div class="text-[11px] text-gray-400 mt-1">EMI • SIP • FD • GST Instant Calculators</div>
+                </div>
+              </div>
+              <div class="p-6">
+                <span class="inline-block text-[11px] font-semibold uppercase tracking-wider text-electric bg-electric/10 border border-electric/25 px-2.5 py-0.5 rounded-full mb-3">Web Application</span>
+                <h3 class="font-heading text-lg font-bold text-white mb-2">EazyCalc</h3>
+                <p class="text-sm text-gray-400 leading-relaxed">
+                  Lightning-fast multi-tool Indian financial calculator suite with real-time breakdowns and 1-click exportable summaries deployed on static cloud hosting.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6">
+              <a href="https://eazycalc.in" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-obsidian hover:bg-gray-800 text-gray-200 border border-slateborder text-sm font-semibold transition-all">
+                Visit eazycalc.in
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. ENGAGEMENT & PRICING PLANS
+    ========================================================== -->
+    <section id="pricing" class="py-20 md:py-28 bg-[#0C111D] border-y border-slateborder">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <span class="text-xs font-semibold uppercase tracking-widest text-electric">Transparent INR Engagements</span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-white mt-2">
+            Built for Indian SMEs—No Hidden Per-User Fees
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-gray-400">
+            Choose a dedicated automation retainer, a crisp business website launch, or our full growth stack.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+
+          <!-- Plan 1: Business Website Pack -->
+          <div class="card-surface rounded-2xl p-7 flex flex-col justify-between reveal">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Web &amp; Email Foundation</div>
+              <h3 class="font-heading text-xl font-bold text-white">Business Website Pack</h3>
+              <div class="mt-4 pb-5 border-b border-slateborder">
+                <span class="font-heading text-3xl font-extrabold text-white">₹14,999</span>
+                <span class="text-xs text-gray-400 ml-1">onwards / one-time</span>
+              </div>
+              <p class="text-sm text-gray-400 mt-4 mb-5">
+                Complete responsive business website and authenticated corporate email setup to establish instant authority.
+              </p>
+              <ul class="space-y-3 text-sm text-gray-300 mb-8">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Custom mobile-first responsive website (up to 6 sections)
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Zoho Mail / Business Email setup (SPF, DKIM, DMARC)
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  On-page SEO, SSL certificate &amp; WhatsApp lead forms
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  7–10 business days turnaround
+                </li>
+              </ul>
+            </div>
+            <a href="#contact" onclick="prefillInquiry('Website Development', 'Hi Knox Technologies, I would like a quote for the Business Website Pack.')" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-obsidian hover:bg-gray-800 text-white border border-slateborder text-sm font-semibold transition-all">
+              Get Started
+            </a>
+          </div>
+
+          <!-- Plan 2: Automation Retainer (Highlighted / Most Popular) -->
+          <div class="relative rounded-2xl bg-slatecard border-2 border-electric p-7 flex flex-col justify-between shadow-2xl shadow-electric/15 reveal">
+            <div class="absolute -top-3.5 left-1/2 -translate-x-1/2">
+              <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-electric text-white text-[11px] font-bold uppercase tracking-wider shadow-lg shadow-electric/30">
+                Most Popular
+              </span>
+            </div>
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-electric mb-2 pt-1">Core Automation Stack</div>
+              <h3 class="font-heading text-2xl font-extrabold text-white">Automation Retainer</h3>
+              <div class="mt-4 pb-5 border-b border-slateborder">
+                <span class="font-heading text-3xl font-extrabold text-white">₹7,500</span>
+                <span class="text-xs text-gray-400 ml-1">/month + custom setup</span>
+              </div>
+              <p class="text-sm text-gray-300 mt-4 mb-5">
+                Custom workflow bots and operational dashboards with 24/7 dedicated cloud hosting, backups, and direct support.
+              </p>
+              <ul class="space-y-3 text-sm text-gray-200 mb-8">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Custom Operations / Field-Staff Dashboard or Tracker
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  WhatsApp &amp; Telegram workflow bots + auto-alerts
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  24/7 managed self-hosted Linux server &amp; daily backups
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Unlimited staff logins — zero per-user licensing bloat
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Real-time error monitoring &amp; fast WhatsApp support
+                </li>
+              </ul>
+            </div>
+            <a href="#contact" onclick="prefillInquiry('Business Automation', 'Hi Knox Technologies, I would like to request a quote for the Automation Retainer.')" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-electric hover:bg-blue-500 text-white text-sm font-semibold shadow-lg shadow-electric/25 transition-all">
+              Request Quote
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+
+          <!-- Plan 3: Complete Growth Bundle -->
+          <div class="card-surface rounded-2xl p-7 flex flex-col justify-between reveal">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-emeraldaccent mb-2">End-to-End Digital Upgrade</div>
+              <h3 class="font-heading text-xl font-bold text-white">Complete Growth Bundle</h3>
+              <div class="mt-4 pb-5 border-b border-slateborder">
+                <span class="font-heading text-3xl font-extrabold text-white">Custom Quote</span>
+                <span class="text-xs text-gray-400 ml-1">tailored in ₹ INR</span>
+              </div>
+              <p class="text-sm text-gray-400 mt-4 mb-5">
+                Full-stack transformation combining a high-converting corporate website, custom automation engine, and priority SLA.
+              </p>
+              <ul class="space-y-3 text-sm text-gray-300 mb-8">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  High-performance Corporate Website + Business Email
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Bespoke Multi-Bot Automation &amp; Operations Dashboard
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Direct Website-to-CRM / WhatsApp Lead Automation
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-emeraldaccent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                  Priority WhatsApp Engineering Support &amp; Monthly Iterations
+                </li>
+              </ul>
+            </div>
+            <a href="#contact" onclick="prefillInquiry('Business Automation', 'Hi Knox Technologies, I am interested in the Complete Growth Bundle (Website + Custom Automation).')" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-obsidian hover:bg-gray-800 text-white border border-slateborder text-sm font-semibold transition-all">
+              Request Quote
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         10. SHORT FAQ ACCORDION (5 QUESTIONS)
+    ========================================================== -->
+    <section id="faq" class="py-20 md:py-24">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12 reveal">
+          <span class="text-xs font-semibold uppercase tracking-widest text-electric">FAQ</span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-white mt-2">
+            Common Questions Answered
+          </h2>
+        </div>
+
+        <div class="space-y-3.5 reveal">
+          <!-- FAQ 1: Monthly Maintenance -->
+          <div class="faq-item card-surface rounded-xl">
+            <button type="button" class="faq-trigger w-full px-6 py-4.5 py-5 flex items-center justify-between gap-4 text-left focus:outline-none">
+              <span class="font-heading font-semibold text-sm sm:text-base text-white">What does the monthly maintenance &amp; hosting retainer cover?</span>
+              <svg class="faq-chevron w-5 h-5 text-gray-400 shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer px-6">
+              <p class="pb-5 text-sm text-gray-400 leading-relaxed">
+                It covers dedicated 24/7 cloud server hosting, automated nightly database backups, real-time bot uptime monitoring, API/library updates, SSL renewals, and quick bug fixes—so your business never faces unexpected downtime.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 2: Data Privacy -->
+          <div class="faq-item card-surface rounded-xl">
+            <button type="button" class="faq-trigger w-full px-6 py-5 flex items-center justify-between gap-4 text-left focus:outline-none">
+              <span class="font-heading font-semibold text-sm sm:text-base text-white">Who owns our business data and how is privacy protected?</span>
+              <svg class="faq-chevron w-5 h-5 text-gray-400 shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer px-6">
+              <p class="pb-5 text-sm text-gray-400 leading-relaxed">
+                You retain 100% ownership of your business and customer data. Every automation system runs in an isolated, self-hosted database environment with encrypted HTTPS access, role-restricted controls, and zero third-party data sharing.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 3: Custom Workflow Changes -->
+          <div class="faq-item card-surface rounded-xl">
+            <button type="button" class="faq-trigger w-full px-6 py-5 flex items-center justify-between gap-4 text-left focus:outline-none">
+              <span class="font-heading font-semibold text-sm sm:text-base text-white">Can we modify workflows or add new fields as our business grows?</span>
+              <svg class="faq-chevron w-5 h-5 text-gray-400 shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer px-6">
+              <p class="pb-5 text-sm text-gray-400 leading-relaxed">
+                Yes. Because we custom-build your dashboards and bots on clean, modular code rather than rigid SaaS templates, adding new report columns, alert rules, staff roles, or approval steps is fast and straightforward.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 4: Website Delivery Timeline -->
+          <div class="faq-item card-surface rounded-xl">
+            <button type="button" class="faq-trigger w-full px-6 py-5 flex items-center justify-between gap-4 text-left focus:outline-none">
+              <span class="font-heading font-semibold text-sm sm:text-base text-white">How long does it take to launch a website or automation system?</span>
+              <svg class="faq-chevron w-5 h-5 text-gray-400 shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer px-6">
+              <p class="pb-5 text-sm text-gray-400 leading-relaxed">
+                Business websites and Zoho Mail setups typically go live within 7–10 business days. Custom automation bots and operations dashboards usually launch their first working version in 2–3 weeks after the workflow audit.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 5: Support -->
+          <div class="faq-item card-surface rounded-xl">
+            <button type="button" class="faq-trigger w-full px-6 py-5 flex items-center justify-between gap-4 text-left focus:outline-none">
+              <span class="font-heading font-semibold text-sm sm:text-base text-white">How does ongoing technical support work after launch?</span>
+              <svg class="faq-chevron w-5 h-5 text-gray-400 shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer px-6">
+              <p class="pb-5 text-sm text-gray-400 leading-relaxed">
+                You get direct WhatsApp and phone support with our Mumbai engineering team—no automated call centers or 5-day support tickets. Active retainer clients also get automated health-alert monitoring so we catch issues before your team notices.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         11. CONTACT SECTION
+    ========================================================== -->
+    <section id="contact" class="py-20 md:py-28 bg-[#0C111D] border-t border-slateborder">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <!-- Left: Contact Details -->
+          <div class="lg:col-span-5 space-y-6 reveal">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-widest text-emeraldaccent">Start a Conversation</span>
+              <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-white mt-2">
+                Let’s Automate Your Business Operations
+              </h2>
+              <p class="mt-3 text-sm sm:text-base text-gray-400 leading-relaxed">
+                Tell us what’s slowing your team down—or share your website goals. We respond quickly with practical solutions and transparent ₹ INR estimates.
+              </p>
+            </div>
+
+            <div class="space-y-3.5 pt-2">
+              <div class="card-surface rounded-xl p-4 flex items-center gap-4">
+                <div class="w-11 h-11 rounded-lg bg-electric/10 border border-electric/25 flex items-center justify-center text-electric shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
                 <div>
-                    <h4 style="font-size: 24px; font-weight: 800; margin-bottom: 8px;">Professional Business Email</h4>
-                    <p style="opacity: 0.9; max-width: 600px; margin-bottom: 16px; font-size: 15px;">Stop using @gmail.com. Upgrade to a secure corporate identity with SPF, DKIM & DMARC setup.</p>
-                    <div style="font-size: 28px; font-weight: 800;">₹1,500 <span style="font-size: 14px; font-weight: 500; opacity: 0.8;">PER I'D- Year</span></div>
+                  <div class="text-xs uppercase tracking-wider text-gray-400 font-semibold">Phone / WhatsApp</div>
+                  <div class="text-sm sm:text-base font-semibold text-white mt-0.5">[YOUR_PHONE]</div>
                 </div>
-                <a href="https://wa.me/918009262472?text=Hi%20Knox%20Technologies,%20I%20want%20to%20setup%20business%20email." target="_blank" rel="noopener noreferrer" class="btn-gradient" style="background: white; color: var(--primary);">Setup Email</a>
-            </div>
-        </div>
-    </section>
+              </div>
 
-    <section class="section-padding">
-        <div class="container section-title" data-aos="fade-up" style="margin-bottom: 30px;">
-            <h2>Success Stories</h2>
-            <p>Real infrastructure deployments. Touch to pause.</p>
-        </div>
-        
-        <div class="marquee-wrapper">
-            <div class="marquee-content">
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-graduation-cap"></i></div><h4>School ERP System</h4><p>Digitized complete operations for 2000+ students with advanced portal.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-chart-line"></i></div><h4>eCommerce Growth</h4><p>Built Shopify store scaling to ₹10L/month revenue smoothly.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-shield-halved"></i></div><h4>Corporate Email Migration</h4><p>Seamlessly migrated 500+ users to Zoho Mail securely.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-cloud"></i></div><h4>Cloud Infrastructure Setup</h4><p>Deployed scalable AWS servers maintaining 99.99% global uptime.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-users-gear"></i></div><h4>Custom CRM Integration</h4><p>Developed automated sales pipelines boosting conversions by 40%.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-truck-fast"></i></div><h4>Logistics API Development</h4><p>Integrated real-time tracking for 500+ daily nationwide deliveries.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-building"></i></div><h4>Real Estate Portal</h4><p>Engineered property listing platform with virtual tour capabilities.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-wallet"></i></div><h4>FinTech App Deployment</h4><p>Secured high-frequency trading platform with bank-grade encryption.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-stethoscope"></i></div><h4>Healthcare System Update</h4><p>Modernized patient record management for multi-specialty hospital.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-boxes-stacked"></i></div><h4>B2B Wholesale Platform</h4><p>Automated bulk ordering and dynamic pricing for 100+ vendors.</p></div>
-                
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-graduation-cap"></i></div><h4>School ERP System</h4><p>Digitized complete operations for 2000+ students with advanced portal.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-chart-line"></i></div><h4>eCommerce Growth</h4><p>Built Shopify store scaling to ₹10L/month revenue smoothly.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-shield-halved"></i></div><h4>Corporate Email Migration</h4><p>Seamlessly migrated 500+ users to Zoho Mail securely.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-cloud"></i></div><h4>Cloud Infrastructure Setup</h4><p>Deployed scalable AWS servers maintaining 99.99% global uptime.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-users-gear"></i></div><h4>Custom CRM Integration</h4><p>Developed automated sales pipelines boosting conversions by 40%.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-truck-fast"></i></div><h4>Logistics API Development</h4><p>Integrated real-time tracking for 500+ daily nationwide deliveries.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-building"></i></div><h4>Real Estate Portal</h4><p>Engineered property listing platform with virtual tour capabilities.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-wallet"></i></div><h4>FinTech App Deployment</h4><p>Secured high-frequency trading platform with bank-grade encryption.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-stethoscope"></i></div><h4>Healthcare System Update</h4><p>Modernized patient record management for multi-specialty hospital.</p></div>
-                <div class="story-card"><div class="story-icon"><i class="fa-solid fa-boxes-stacked"></i></div><h4>B2B Wholesale Platform</h4><p>Automated bulk ordering and dynamic pricing for 100+ vendors.</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQs Section -->
-    <section id="faqs" class="container section-padding">
-        <div class="section-title" data-aos="fade-up">
-            <!-- Point 1: Heading changed to FAQs to prevent text overflow -->
-            <h2>FAQs</h2>
-            <p>Everything you need to know about our services.</p>
-        </div>
-        <div class="faq-container" data-aos="fade-up">
-            <details class="faq-item">
-                <summary>How long does it take to build a website?</summary>
-                <div class="faq-content">For a standard corporate website, it usually takes 1 to 2 weeks. Complex eCommerce or custom enterprise platforms may take 4 to 8 weeks depending on the requirements.</div>
-            </details>
-            <details class="faq-item">
-                <summary>What is included in the Corporate Email Setup?</summary>
-                <div class="faq-content">We include complete SPF, DKIM, and DMARC configuration to ensure your emails never land in spam, using robust platforms like Zoho Mail or Google Workspace.</div>
-            </details>
-            <details class="faq-item">
-                <summary>Do you provide reliable hosting services?</summary>
-                <div class="faq-content">Yes, we deploy on enterprise-grade cloud infrastructure like AWS, Google Cloud, and Microsoft Azure to ensure 99.99% uptime and fast loading speeds.</div>
-            </details>
-            <details class="faq-item">
-                <summary>Can you upgrade my existing website?</summary>
-                <div class="faq-content">Absolutely. We can redesign and migrate your existing platform to modern frameworks for better speed, security, and conversion rates.</div>
-            </details>
-            <details class="faq-item">
-                <summary>Will my website be mobile-friendly?</summary>
-                <div class="faq-content">Yes, all the websites we build are 100% mobile-responsive, ensuring they look and perform flawlessly on all smartphones, tablets, and desktops.</div>
-            </details>
-            <details class="faq-item">
-                <summary>What happens after the website is launched?</summary>
-                <div class="faq-content">We offer priority support, continuous maintenance, and security updates to ensure your digital front runs smoothly without any technical glitches.</div>
-            </details>
-            <details class="faq-item">
-                <summary>Is SEO included in your web development packages?</summary>
-                <div class="faq-content">Yes, foundational on-page SEO, fast loading speeds, optimized meta tags, and structured data schemas are included by default to boost search rankings.</div>
-            </details>
-            <details class="faq-item">
-                <summary>How secure is your enterprise infrastructure?</summary>
-                <div class="faq-content">We implement advanced security protocols, bank-grade SSL encryption, and continuous monitoring to keep your corporate data and customer information completely safe.</div>
-            </details>
-            <details class="faq-item">
-                <summary>What is the process to get started?</summary>
-                <div class="faq-content">Simply contact us via the form or WhatsApp, discuss your requirements with our team, and our engineers will deploy the perfect IT solution for your brand.</div>
-            </details>
-            <details class="faq-item">
-                <summary>Can I migrate my emails from Gmail/Yahoo to a professional domain?</summary>
-                <div class="faq-content">Yes, we handle seamless, zero-data-loss migrations from personal emails to professional corporate domains, transferring all your previous emails safely.</div>
-            </details>
-        </div>
-    </section>
-
-    <section id="clients" class="section-padding" style="padding-top: 0;">
-        <div class="container section-title" data-aos="fade-up" style="margin-bottom: 30px;">
-            <h2>Clients</h2>
-        </div>
-        <div class="marquee-wrapper">
-            <div class="marquee-content">
-                <div class="logo-card"><img src="images/client1.jpeg" alt="Client 1"></div>
-                <div class="logo-card"><img src="images/client2.png" alt="Client 2"></div>
-                <div class="logo-card"><img src="images/client3.png" alt="Client 3"></div>
-                <div class="logo-card"><img src="images/client4.jpeg" alt="Client 4"></div>
-                <div class="logo-card"><img src="images/client5.png" alt="Client 5"></div>
-                <div class="logo-card"><img src="images/client6.png" alt="Client 6"></div>
-                <div class="logo-card"><img src="images/client7.png" alt="Client 7"></div>
-                <div class="logo-card"><img src="images/client8.jpeg" alt="Client 8"></div>
-                <div class="logo-card"><img src="images/client9.jpeg" alt="Client 9"></div>
-                <div class="logo-card"><img src="images/client10.jpeg" alt="Client 10"></div>
-
-                <div class="logo-card"><img src="images/client1.jpeg" alt="Client 1"></div>
-                <div class="logo-card"><img src="images/client2.png" alt="Client 2"></div>
-                <div class="logo-card"><img src="images/client3.png" alt="Client 3"></div>
-                <div class="logo-card"><img src="images/client4.jpeg" alt="Client 4"></div>
-                <div class="logo-card"><img src="images/client5.png" alt="Client 5"></div>
-                <div class="logo-card"><img src="images/client6.png" alt="Client 6"></div>
-                <div class="logo-card"><img src="images/client7.png" alt="Client 7"></div>
-                <div class="logo-card"><img src="images/client8.jpeg" alt="Client 8"></div>
-                <div class="logo-card"><img src="images/client9.jpeg" alt="Client 9"></div>
-                <div class="logo-card"><img src="images/client10.jpeg" alt="Client 10"></div>
-            </div>
-        </div>
-    </section>
-
-    <section id="technologies" class="section-padding" style="padding-top: 0;">
-        <div class="container section-title" data-aos="fade-up" style="margin-bottom: 30px;">
-            <h2>Technologies we use</h2>
-        </div>
-        <div class="marquee-wrapper">
-            <div class="marquee-content-reverse">
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud"><span class="logo-name">Google Cloud</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="Oracle"><span class="logo-name">Oracle</span></div>
-                <div class="logo-card"><img src="https://www.vectorlogo.zone/logos/zoho/zoho-icon.svg" alt="Zoho"><span class="logo-name">Zoho</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" alt="Microsoft"><span class="logo-name">Microsoft Azure</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS"><span class="logo-name">AWS</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python"><span class="logo-name">Python</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux"><span class="logo-name">Linux</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare"><span class="logo-name">Cloudflare</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5"><span class="logo-name">HTML5</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3"><span class="logo-name">CSS3</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JS"><span class="logo-name">JavaScript</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React"><span class="logo-name">React</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Nodejs"><span class="logo-name">Node.js</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git"><span class="logo-name">Git</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker"><span class="logo-name">Docker</span></div>
-                
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud"><span class="logo-name">Google Cloud</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="Oracle"><span class="logo-name">Oracle</span></div>
-                <div class="logo-card"><img src="https://www.vectorlogo.zone/logos/zoho/zoho-icon.svg" alt="Zoho"><span class="logo-name">Zoho</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" alt="Microsoft"><span class="logo-name">Microsoft Azure</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS"><span class="logo-name">AWS</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python"><span class="logo-name">Python</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux"><span class="logo-name">Linux</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare"><span class="logo-name">Cloudflare</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5"><span class="logo-name">HTML5</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3"><span class="logo-name">CSS3</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JS"><span class="logo-name">JavaScript</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React"><span class="logo-name">React</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Nodejs"><span class="logo-name">Node.js</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git"><span class="logo-name">Git</span></div>
-                <div class="logo-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker"><span class="logo-name">Docker</span></div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="section-padding" style="border-top: 1px solid var(--border-color);">
-        <div class="container contact-grid">
-            <div class="contact-info" data-aos="fade-right">
-                <h2>Contact Us</h2>
-                <p class="lead">Ready to upgrade your corporate IT infrastructure? Drop a message and our technical experts will get back to you.</p>
-
-                <div class="info-cards-wrapper">
-                    <div class="info-card">
-                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
-                        <div class="info-text">
-                            <h5>Call Us Directly</h5>
-                            <p>8009262472</p>
-                        </div>
-                    </div>
-                    <div class="info-card">
-                        <div class="info-icon"><i class="fa-regular fa-envelope"></i></div>
-                        <div class="info-text">
-                            <h5>Email For Support/Sales</h5>
-                            <p>sales@knoxit.in<br>support@knoxit.in</p>
-                        </div>
-                    </div>
-                    <div class="info-card">
-                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
-                        <div class="info-text">
-                            <h5>Add:</h5>
-                            <p>Hema Industrial Estate, E-7,<br>Andheri East, Mumbai 400060</p>
-                        </div>
-                    </div>
+              <div class="card-surface rounded-xl p-4 flex items-center gap-4">
+                <div class="w-11 h-11 rounded-lg bg-emeraldaccent/10 border border-emeraldaccent/25 flex items-center justify-center text-emeraldaccent shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                 </div>
+                <div>
+                  <div class="text-xs uppercase tracking-wider text-gray-400 font-semibold">Email</div>
+                  <div class="text-sm sm:text-base font-semibold text-white mt-0.5">[YOUR_EMAIL]</div>
+                </div>
+              </div>
+
+              <div class="card-surface rounded-xl p-4 flex items-center gap-4">
+                <div class="w-11 h-11 rounded-lg bg-electric/10 border border-electric/25 flex items-center justify-center text-electric shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <div class="text-xs uppercase tracking-wider text-gray-400 font-semibold">Location</div>
+                  <div class="text-sm sm:text-base font-semibold text-white mt-0.5">Mumbai, Maharashtra, India</div>
+                </div>
+              </div>
             </div>
 
-            <div class="contact-form" data-aos="fade-left">
-                <form id="knoxForm">
-                    <input type="hidden" name="subject" value="New Inquiry from Knox Website">
-                    <input type="hidden" name="from_name" value="Knox IT Portal">
-                    <div class="form-group">
-                        <label>Full Name</label>
-                        <input type="text" name="name" class="form-control" required>
-                    </div>
-                    <div class="form-group">
-                        <label>Email Address</label>
-                        <input type="email" name="email" class="form-control" required>
-                    </div>
-                    <div class="form-group">
-                        <label>Service Required</label>
-                        <select name="service" class="form-control">
-                            <option>Website Development</option>
-                            <option>Business Email Setup</option>
-                            <option>Enterprise eCommerce</option>
-                            <option>Other / Consulting</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label>Message</label>
-                        <textarea name="message" class="form-control" required></textarea>
-                    </div>
-                    <button type="submit" class="btn-gradient btn-block" style="background: white; color: var(--primary); font-size: 16px;">Send Message</button>
-                </form>
+            <div class="p-5 rounded-xl bg-emeraldaccent/5 border border-emeraldaccent/25">
+              <div class="flex items-center gap-2 text-emeraldaccent text-xs font-bold uppercase tracking-wider mb-1.5">
+                <span class="w-2 h-2 rounded-full bg-emeraldaccent live-dot"></span>
+                Prefer Instant Chat?
+              </div>
+              <p class="text-xs sm:text-sm text-gray-300 mb-3">
+                Message us directly on WhatsApp to discuss your workflow or request a quick live demo.
+              </p>
+              <a href="https://wa.me/91YOUR_PHONE?text=Hi%20Knox%20Technologies%2C%20I%20would%20like%20to%20discuss%20automation%20or%20website%20services." target="_blank" rel="noopener noreferrer" class="wa-dynamic-link inline-flex items-center gap-2 text-sm font-semibold text-emeraldaccent hover:text-emerald-300 transition-colors">
+                Chat on WhatsApp →
+              </a>
             </div>
+          </div>
+
+          <!-- Right: Inquiry Form (Formspree / Web3Forms Ready) -->
+          <div class="lg:col-span-7 reveal">
+            <div class="card-surface rounded-2xl p-6 sm:p-8">
+              <!--
+                STATIC FORM SETUP:
+                Option A (Web3Forms): Replace YOUR_WEB3FORMS_ACCESS_KEY below and keep action="https://api.web3forms.com/submit".
+                Option B (Formspree): Set action="https://formspree.io/f/YOUR_FORM_ID" and remove the access_key hidden input.
+              -->
+              <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate class="space-y-5">
+                <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+                <input type="hidden" name="subject" value="New Inquiry — Knox Technologies (knoxit.in)" />
+                <input type="hidden" name="from_name" value="Knox Technologies Website" />
+                <input type="checkbox" name="botcheck" class="hidden" style="display:none;" tabindex="-1" autocomplete="off" />
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="field-name" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Your Name *</label>
+                    <input id="field-name" name="name" type="text" required placeholder="e.g., Rahul Sharma" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-slateborder text-sm text-white placeholder-gray-500 focus:outline-none focus:border-electric transition-colors" />
+                  </div>
+                  <div>
+                    <label for="field-company" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Company Name *</label>
+                    <input id="field-company" name="company" type="text" required placeholder="e.g., Apex Services Pvt Ltd" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-slateborder text-sm text-white placeholder-gray-500 focus:outline-none focus:border-electric transition-colors" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="field-phone" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Phone / WhatsApp *</label>
+                    <input id="field-phone" name="phone" type="tel" required placeholder="+91 98XXXXXXXX" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-slateborder text-sm text-white placeholder-gray-500 focus:outline-none focus:border-electric transition-colors" />
+                  </div>
+                  <div>
+                    <label for="field-service" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Service Needed *</label>
+                    <select id="field-service" name="service" required class="w-full px-4 py-3 rounded-xl bg-obsidian border border-slateborder text-sm text-white focus:outline-none focus:border-electric transition-colors">
+                      <option value="Business Automation">Business Automation</option>
+                      <option value="Custom Dashboard">Custom Dashboard</option>
+                      <option value="Website Development">Website Development</option>
+                      <option value="Business Email">Business Email</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="field-message" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Tell Us About Your Workflow or Project *</label>
+                  <textarea id="field-message" name="message" rows="4" required placeholder="Briefly describe your team size, current manual workflow, or website requirements..." class="w-full px-4 py-3 rounded-xl bg-obsidian border border-slateborder text-sm text-white placeholder-gray-500 focus:outline-none focus:border-electric transition-colors resize-y"></textarea>
+                </div>
+
+                <!-- Validation / Error Alert -->
+                <div id="form-error" class="hidden px-4 py-3 rounded-xl bg-rose-500/10 border border-rose-500/30 text-xs sm:text-sm text-rose-300"></div>
+
+                <!-- Success Alert -->
+                <div id="form-success" class="hidden px-4 py-4 rounded-xl bg-emeraldaccent/10 border border-emeraldaccent/30 text-sm text-emerald-300 flex items-start gap-3">
+                  <svg class="w-5 h-5 text-emeraldaccent shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                  <div>
+                    <p class="font-semibold text-white">Inquiry Received!</p>
+                    <p class="text-xs text-gray-300 mt-0.5">Thank you for contacting Knox Technologies. Our team will reach out on WhatsApp/phone shortly.</p>
+                  </div>
+                </div>
+
+                <button id="form-submit-btn" type="submit" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-electric hover:bg-blue-500 text-white font-semibold text-sm sm:text-base shadow-lg shadow-electric/25 transition-all">
+                  <span>Send Inquiry</span>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </button>
+              </form>
+            </div>
+          </div>
+
         </div>
+      </div>
     </section>
+  </main>
 
-    <div class="popup-overlay" id="successPopup">
-        <div class="popup-box">
-            <div class="popup-icon"><i class="fa-solid fa-circle-check"></i></div>
-            <h3>Successfully Sent!</h3>
-            <p>Our technical team will contact you shortly.</p>
-        </div>
-    </div>
-
-    <div class="popup-overlay" id="modalAbout">
-        <div class="modal-box">
-            <i class="fa-solid fa-xmark close-btn" onclick="closeModal('modalAbout')"></i>
-            <h3>About Us</h3>
-            <p>Knox Technologies delivers premium web development, secure business email, and scalable IT infrastructure designed for high-growth modern brands. We are dedicated to providing enterprise-grade technology to businesses of all sizes, ensuring reliability, speed, and security.</p>
-        </div>
-    </div>
-    <div class="popup-overlay" id="modalContact">
-        <div class="modal-box">
-            <i class="fa-solid fa-xmark close-btn" onclick="closeModal('modalContact')"></i>
-            <h3>Contact Us</h3>
-            <p><strong>Phone:</strong> 8009262472</p>
-            <p><strong>Sales:</strong> sales@knoxit.in</p>
-            <p><strong>Support:</strong> support@knoxit.in</p>
-            <p><strong>Address:</strong> Hema Industrial Estate, E-7, Andheri East, Mumbai 400060</p>
-        </div>
-    </div>
-    <div class="popup-overlay" id="modalTerms">
-        <div class="modal-box">
-            <i class="fa-solid fa-xmark close-btn" onclick="closeModal('modalTerms')"></i>
-            <h3>Terms of Service</h3>
-            <p>By accessing our website and utilizing our IT services, you agree to comply with our terms and conditions. All project timelines and deliverables are subject to the signed service agreements. Knox Technologies reserves the right to modify service packages based on client requirements.</p>
-        </div>
-    </div>
-    <div class="popup-overlay" id="modalPrivacy">
-        <div class="modal-box">
-            <i class="fa-solid fa-xmark close-btn" onclick="closeModal('modalPrivacy')"></i>
-            <h3>Privacy Policy</h3>
-            <p>We value your privacy. Any information submitted through our contact forms is strictly used for communication and project scoping. We do not sell, rent, or distribute your personal or business data to third-party vendors without explicit consent.</p>
-        </div>
-    </div>
-
-    <footer class="corporate-footer">
-        <div class="container footer-content">
-            <div class="footer-links">
-                <a onclick="openModal('modalAbout')">About Us</a>
-                <a onclick="openModal('modalContact')">Contact Us</a>
-                <a onclick="openModal('modalTerms')">Terms</a>
-                <a onclick="openModal('modalPrivacy')">Privacy</a>
+  <!-- =========================================================
+       12. FOOTER
+  ========================================================== -->
+  <footer class="bg-obsidian border-t border-slateborder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-slateborder">
+        <!-- Brand Summary -->
+        <div class="md:col-span-5 space-y-3">
+          <a href="#top" class="inline-flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-electric to-blue-700 flex items-center justify-center">
+              <svg class="w-4 h-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16"/><path d="M18 4L8 12l10 8"/></svg>
             </div>
-            <div class="footer-socials">
-                <a class="insta" href="https://www.instagram.com/knoxit.in?igsh=M2xtcmljZjczOTMw" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
-                <a class="fb" href="https://www.facebook.com/profile.php?id=61576599274405&mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
-                <a class="yt" href="https://www.youtube.com/@KnoxITServices" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
-            </div>
+            <span class="font-heading font-extrabold text-lg text-white">Knox <span class="text-electric">Technologies</span></span>
+          </a>
+          <p class="text-sm text-gray-400 max-w-sm leading-relaxed">
+            Self-hosted business automation dashboards, WhatsApp &amp; Telegram workflow bots, and high-performance corporate websites for growing Indian SMEs.
+          </p>
+          <p class="text-xs text-gray-500 flex items-center gap-1.5 pt-1">
+            <svg class="w-3.5 h-3.5 text-electric" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Mumbai, Maharashtra, India • knoxit.in
+          </p>
         </div>
-        <div class="footer-bottom">
-            Knox Technologies © 2026 All Rights Reserved
-        </div>
-    </footer>
 
-    <a href="https://wa.me/918009262472?text=Hi%20Knox%20Technologies,%20I%20want%20to%20upgrade%20my%20digital%20infrastructure." class="whatsapp-float" target="_blank" rel="noopener noreferrer">
-        <i class="fa-brands fa-whatsapp"></i>
-    </a>
-    
-    <div class="sticky-bottom-bar">
-        <a href="https://wa.me/918009262472?text=Hi%20Knox%20Technologies,%20I%20want%20to%20upgrade%20my%20digital%20infrastructure." target="_blank" rel="noopener noreferrer">Launch Now <i class="fa-solid fa-arrow-right"></i></a>
+        <!-- Quick Links -->
+        <div class="md:col-span-4">
+          <h4 class="font-heading text-xs font-bold uppercase tracking-wider text-gray-300 mb-3.5">Quick Links</h4>
+          <ul class="grid grid-cols-2 gap-y-2.5 text-sm text-gray-400">
+            <li><a href="#automation" class="hover:text-white transition-colors">Automation</a></li>
+            <li><a href="#websites" class="hover:text-white transition-colors">Websites</a></li>
+            <li><a href="#process" class="hover:text-white transition-colors">Process</a></li>
+            <li><a href="#work" class="hover:text-white transition-colors">Selected Work</a></li>
+            <li><a href="#pricing" class="hover:text-white transition-colors">Pricing</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal & Direct -->
+        <div class="md:col-span-3">
+          <h4 class="font-heading text-xs font-bold uppercase tracking-wider text-gray-300 mb-3.5">Legal &amp; Contact</h4>
+          <ul class="space-y-2.5 text-sm text-gray-400">
+            <li><button type="button" onclick="openLegalModal('privacy')" class="hover:text-white transition-colors">Privacy Policy</button></li>
+            <li><button type="button" onclick="openLegalModal('terms')" class="hover:text-white transition-colors">Terms of Service</button></li>
+            <li class="text-xs text-gray-500 pt-1">[YOUR_EMAIL]</li>
+            <li class="text-xs text-gray-500">[YOUR_PHONE]</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
+        <p>© 2026 Knox Technologies. All rights reserved.</p>
+        <p>Engineered for 24/7 reliability in Mumbai, India.</p>
+      </div>
     </div>
+  </footer>
 
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        AOS.init({ once: true, offset: 50, duration: 800 });
+  <!-- =========================================================
+       FLOATING WHATSAPP BUTTON
+  ========================================================== -->
+  <a href="https://wa.me/91YOUR_PHONE?text=Hi%20Knox%20Technologies%2C%20I%20would%20like%20to%20book%20a%20Free%20Workflow%20Audit." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="wa-dynamic-link wa-float-btn fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-emeraldaccent hover:bg-emerald-500 text-white flex items-center justify-center shadow-2xl shadow-black/60 transition-transform hover:scale-105">
+    <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.906-.125-.453-.141-1.031-.344-1.766-.656-3.109-1.344-5.141-4.5-5.297-4.703-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .453-.078.703.531.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.156.328-.313.516-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"/>
+    </svg>
+  </a>
 
-        // Typewriter Effect Logic
-        const textToType = "Knox delivers premium web development, secure business email, and scalable IT infrastructure designed for high-growth modern brands.";
-        const typeWriterElement = document.getElementById('typewriter-text');
-        let charIndex = 0;
-        let isDeleting = false;
+  <!-- =========================================================
+       PRIVACY POLICY & TERMS MODALS
+  ========================================================== -->
+  <div id="legal-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="legal-modal-title">
+    <div class="w-full max-w-xl rounded-2xl bg-slatecard border border-slateborder shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-slateborder">
+        <h3 id="legal-modal-title" class="font-heading text-lg font-bold text-white">Legal</h3>
+        <button type="button" onclick="closeLegalModal()" aria-label="Close modal" class="p-1.5 rounded-lg text-gray-400 hover:text-white hover:bg-obsidian transition-colors">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div id="legal-modal-body" class="px-6 py-5 max-h-[70vh] overflow-y-auto text-sm text-gray-300 space-y-3 leading-relaxed"></div>
+      <div class="px-6 py-4 border-t border-slateborder flex justify-end">
+        <button type="button" onclick="closeLegalModal()" class="px-4 py-2 rounded-lg bg-electric hover:bg-blue-500 text-white text-xs font-semibold">Close</button>
+      </div>
+    </div>
+  </div>
 
-        function typeWriter() {
-            if (!isDeleting && charIndex <= textToType.length) {
-                typeWriterElement.innerHTML = textToType.substring(0, charIndex);
-                charIndex++;
-                setTimeout(typeWriter, 40);
-            } else if (!isDeleting && charIndex > textToType.length) {
-                isDeleting = true;
-                setTimeout(typeWriter, 15000); 
-            } else if (isDeleting && charIndex > 0) {
-                typeWriterElement.innerHTML = textToType.substring(0, charIndex - 1);
-                charIndex--;
-                setTimeout(typeWriter, 20);
-            } else if (isDeleting && charIndex === 0) {
-                isDeleting = false;
-                setTimeout(typeWriter, 500);
-            }
-        }
-        
-        document.addEventListener("DOMContentLoaded", function() {
-            typeWriter();
+  <!-- =========================================================
+       VANILLA JAVASCRIPT
+  ========================================================== -->
+  <script>
+    // 1. Mobile Hamburger Menu
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+
+    function toggleMobileMenu(forceClose = false) {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      const shouldOpen = forceClose ? false : isHidden;
+      mobileMenu.classList.toggle('hidden', !shouldOpen);
+      iconOpen.classList.toggle('hidden', shouldOpen);
+      iconClose.classList.toggle('hidden', !shouldOpen);
+      menuBtn.setAttribute('aria-expanded', String(shouldOpen));
+    }
+
+    menuBtn.addEventListener('click', () => toggleMobileMenu());
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => toggleMobileMenu(true));
+    });
+
+    // 2. Portfolio Filter Tabs
+    const filterButtons = document.querySelectorAll('.work-tab');
+    const workCards = document.querySelectorAll('.work-card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+
+        filterButtons.forEach((b) => {
+          b.classList.remove('bg-electric', 'text-white');
+          b.classList.add('text-gray-400');
         });
+        btn.classList.add('bg-electric', 'text-white');
+        btn.classList.remove('text-gray-400');
 
-        // Counter Logic
-        const counters = document.querySelectorAll('.counter-value');
-        
-        const animateCounters = () => {
-            counters.forEach(counter => {
-                const updateCount = () => {
-                    const target = +counter.getAttribute('data-target');
-                    const count = +counter.innerText;
-                    
-                    let inc = target / 100;
-                    if (target < 10) {
-                        inc = 1;
-                    }
-
-                    if (count < target) {
-                        counter.innerText = Math.ceil(count + inc);
-                        setTimeout(updateCount, target < 10 ? 400 : 15);
-                    } else {
-                        counter.innerText = target + counter.getAttribute('data-suffix');
-                    }
-                };
-                updateCount();
-            });
-        };
-
-        const observer = new IntersectionObserver(entries => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    animateCounters();
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.5 });
-
-        const statsSection = document.getElementById('stats-section');
-        if (statsSection) observer.observe(statsSection);
-
-        // Web3Forms Logic
-        const form = document.getElementById('knoxForm');
-        const popup = document.getElementById('successPopup');
-
-        form.addEventListener('submit', function(e) {
-            e.preventDefault();
-            const formData = new FormData(form);
-            formData.append('access_key', '94a17473-8d95-43ec-9b0e-e39d7f2cee6c');
-
-            fetch('https://api.web3forms.com/submit', {
-                method: 'POST',
-                body: formData
-            })
-            .then(async (response) => {
-                if (response.status == 200) {
-                    form.reset();
-                    popup.style.display = 'flex';
-                    setTimeout(() => {
-                        popup.style.display = 'none';
-                    }, 3000);
-                }
-            })
-            .catch(error => {
-                console.log(error);
-            });
+        workCards.forEach((card) => {
+          const category = card.getAttribute('data-category');
+          if (filter === 'all' || category === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
         });
+      });
+    });
 
-        function openModal(modalId) { document.getElementById(modalId).style.display = 'flex'; }
-        function closeModal(modalId) { document.getElementById(modalId).style.display = 'none'; }
-        
-        window.onclick = function(event) {
-            if (event.target.classList.contains('popup-overlay')) {
-                event.target.style.display = 'none';
-            }
+    // 3. FAQ Accordion
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach((item) => {
+      const trigger = item.querySelector('.faq-trigger');
+      trigger.addEventListener('click', () => {
+        const isActive = item.classList.contains('active');
+        faqItems.forEach((el) => el.classList.remove('active'));
+        if (!isActive) item.classList.add('active');
+      });
+    });
+
+    // 4. Prefill Contact Form from Pricing / Demo CTAs
+    function prefillInquiry(serviceValue, defaultMessage) {
+      const serviceSelect = document.getElementById('field-service');
+      const messageField = document.getElementById('field-message');
+      if (serviceSelect && serviceValue) {
+        serviceSelect.value = serviceValue;
+      }
+      if (messageField && defaultMessage) {
+        messageField.value = defaultMessage;
+      }
+    }
+
+    // 5. Inquiry Form Validation & Static Submission (Web3Forms / Formspree)
+    const contactForm = document.getElementById('contact-form');
+    const formError = document.getElementById('form-error');
+    const formSuccess = document.getElementById('form-success');
+    const submitBtn = document.getElementById('form-submit-btn');
+
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      formError.classList.add('hidden');
+      formSuccess.classList.add('hidden');
+
+      const name = document.getElementById('field-name').value.trim();
+      const company = document.getElementById('field-company').value.trim();
+      const phone = document.getElementById('field-phone').value.trim();
+      const message = document.getElementById('field-message').value.trim();
+
+      if (!name || !company || !phone || !message) {
+        formError.textContent = 'Please complete all required fields before submitting.';
+        formError.classList.remove('hidden');
+        return;
+      }
+
+      const cleanedDigits = phone.replace(/\D/g, '');
+      if (cleanedDigits.length < 10) {
+        formError.textContent = 'Please enter a valid 10-digit Phone or WhatsApp number.';
+        formError.classList.remove('hidden');
+        return;
+      }
+
+      const originalBtnHTML = submitBtn.innerHTML;
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span>Sending...</span>';
+
+      const formData = new FormData(contactForm);
+      const accessKey = formData.get('access_key');
+
+      try {
+        // If placeholder key is still present, provide clean demo feedback until configured
+        if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+          await new Promise((resolve) => setTimeout(resolve, 500));
+          contactForm.reset();
+          formSuccess.classList.remove('hidden');
+        } else {
+          const response = await fetch(contactForm.action, {
+            method: 'POST',
+            body: formData,
+            headers: { Accept: 'application/json' },
+          });
+          if (response.ok) {
+            contactForm.reset();
+            formSuccess.classList.remove('hidden');
+          } else {
+            throw new Error('Submission failed');
+          }
         }
-    </script>
+      } catch (err) {
+        formError.textContent = 'Unable to send right now. Please message us directly on WhatsApp.';
+        formError.classList.remove('hidden');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnHTML;
+      }
+    });
+
+    // 6. Privacy Policy & Terms Modals
+    const legalModal = document.getElementById('legal-modal');
+    const legalModalTitle = document.getElementById('legal-modal-title');
+    const legalModalBody = document.getElementById('legal-modal-body');
+
+    const legalContent = {
+      privacy: {
+        title: 'Privacy Policy — Knox Technologies',
+        html: `
+          <p><strong>Effective Date:</strong> January 2026</p>
+          <p>Knox Technologies (knoxit.in) respects your business and personal privacy. Information submitted through our contact forms—including your name, company name, phone/WhatsApp number, and project details—is used solely to respond to your inquiry and scope requested automation or website services.</p>
+          <p><strong>Client System Data:</strong> For custom automation dashboards and self-hosted workflow bots, clients retain 100% ownership of their operational records. We deploy isolated databases with automated backups and never sell, rent, or share client data with third parties.</p>
+          <p>For data removal or privacy inquiries, email us at <strong>[YOUR_EMAIL]</strong>.</p>
+        `,
+      },
+      terms: {
+        title: 'Terms of Service — Knox Technologies',
+        html: `
+          <p><strong>Effective Date:</strong> January 2026</p>
+          <p>By engaging Knox Technologies for business automation, managed server hosting, website development, or corporate email configuration, you agree to the project scope, delivery milestones, and ₹ INR commercial terms documented in your formal proposal or invoice.</p>
+          <p><strong>Hosting &amp; Retainers:</strong> Managed cloud servers, automated backups, and ongoing WhatsApp support are provided continuously for active retainer plans. Domain renewals and third-party platform fees (such as Zoho Mail or cloud provider quotas, where applicable) are billed transparently as agreed.</p>
+          <p><strong>Jurisdiction:</strong> All engagements are governed under applicable laws in Mumbai, Maharashtra, India.</p>
+        `,
+      },
+    };
+
+    function openLegalModal(type) {
+      const content = legalContent[type];
+      if (!content) return;
+      legalModalTitle.textContent = content.title;
+      legalModalBody.innerHTML = content.html;
+      legalModal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLegalModal() {
+      legalModal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    legalModal.addEventListener('click', (e) => {
+      if (e.target === legalModal) closeLegalModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !legalModal.classList.contains('hidden')) {
+        closeLegalModal();
+      }
+    });
+
+    // 7. Subtle Scroll Reveal Animation
+    const revealElements = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const revealObserver = new IntersectionObserver(
+        (entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1, rootMargin: '0px 0px -30px 0px' }
+      );
+      revealElements.forEach((el) => revealObserver.observe(el));
+    } else {
+      revealElements.forEach((el) => el.classList.add('visible'));
+    }
+  </script>
 </body>
 </html>
