@@ -1,12 +1,15 @@
-
-
-https://knoxit.in/
-2026-12-10
-weekly
-1.0
-
-<image:caption>Knox Technologies official brand logo</image:caption>
-
-
-</image:image>
-
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://knoxit.in/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://knoxit.in/images/favicon.webp</image:loc>
+      <image:title>Knox Technologies - Business Automation &amp; Web Systems</image:title>
+      <image:caption>Knox Technologies official brand logo</image:caption>
+    </image:image>
+  </url>
+</urlset>
