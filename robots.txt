@@ -1,0 +1,45 @@
+# ==============================================================================
+
+# robots.txt for Knox Technologies (https://knoxit.in/)
+
+# Purpose: Allow full indexing by all search engines and declare XML Sitemap
+
+# ==============================================================================
+
+
+
+# Allow all search engine crawlers (Google, Bing, DuckDuckGo, Yahoo, etc.)
+
+User-agent: *
+
+Allow: /
+
+
+
+# Prevent indexing of non-public or system files (if present in repository)
+
+Disallow: /images/desktop.ini
+
+Disallow: /*.ini$
+
+Disallow: /CNAME
+
+
+
+# Explicit allowance for Googlebot and Googlebot-Image (favicon & client logos)
+
+User-agent: Googlebot
+
+Allow: /
+
+
+
+User-agent: Googlebot-Image
+
+Allow: /images/
+
+
+
+# Sitemap Declaration (Used by Google Search Console & Bing Webmaster Tools)
+
+Sitemap: https://knoxit.in/sitemap.xml
